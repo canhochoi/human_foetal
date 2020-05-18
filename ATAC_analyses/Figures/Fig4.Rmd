@@ -1,0 +1,323 @@
+---
+title: "Figure 4"
+output: html_notebook
+---
+
+```{r}
+library(Seurat)
+library(tidyverse)
+library(lemon)
+library(forcats)
+library(ggrepel)
+library(pals)
+
+```
+#  loading objects
+
+```{r}
+
+test = readRDS("/datadisk/Desktop/Projects/SCRNATAC/scATAC/files/test.merged234.Snap.HA.ChromVar.Integr3kb.Rds")
+
+# load 3kb gene body integration 
+merged = as.data.frame(test@meta.data)
+rownames(merged) = paste0(merged$ID, ".clean.bam")
+
+coloursassociated = c( '#1F77B4', '#41C5DE', '#279E68', '#5FD041', '#AA40FC', '#8C564B','#D62728')
+labelsOld = c("MPP","MPP-Cycling","Comm-Prog","Comm-Prog-Cycling","Granulocyte Prog","Prog","notsign")
+labelsNew = c("HSC/MPPs","HSC/MPPs-Cycle","MEMPs","MEMPs-Cycle","GPs","LMPs","Unclassified")
+
+merged$predicted.id = factor(merged$predicted.id, levels = labelsOld, labels = labelsNew)
+
+save = F
+```
+
+# Figure 4A donut
+
+```{r}
+plot_test_set <- as_tibble(merged) %>%
+  group_by(predicted.id) %>%
+  add_count() %>%
+  ungroup() %>%
+  dplyr::select(predicted.id,n) %>%
+  distinct() %>%
+  mutate(per=`n`/sum(`n`)) %>%
+  arrange(desc(predicted.id))
+
+plot_test_set$label <- scales::percent(round(plot_test_set$per,2))
+heat.2 = ggplot(data=plot_test_set)+
+  geom_bar(aes(x="", y=per, fill=predicted.id), stat="identity", width = 1)+
+  coord_polar("y", start=0)+
+  theme_void()+
+  geom_label_repel(aes(x=1, y = cumsum(per) - per/2, label=label)) +
+  scale_fill_manual(values = coloursassociated) + 
+  ggtitle("Most involved classes")
+
+
+# Compute the cumulative percentages (top of each rectangle)
+plot_test_set$ymax = cumsum(plot_test_set$per)
+
+# Compute the bottom of each rectangle
+plot_test_set$ymin = c(0, head(plot_test_set$ymax, n=-1))
+
+# Compute label position
+plot_test_set$labelPosition <- (plot_test_set$ymax + plot_test_set$ymin) / 2
+
+
+# Make the plot
+plot4A = ggplot(plot_test_set, aes(ymax=ymax, ymin=ymin, xmax=4, xmin=3, fill=predicted.id)) +
+  geom_rect() +
+  # geom_bar(stat = "identity", color = "white") +
+  coord_polar(theta="y", start = 0) + # Try to remove that to understand how the chart is built initially
+  xlim(c(2.5, 4)) +
+  theme_void() +
+  
+  scale_fill_manual(values = coloursassociated)+ 
+  
+    # geom_text_repel(x=3.5, aes(y=labelPosition, label=label), size=4, colour = "white") +
+  geom_label_repel(aes(label = label, x = 3.3, y = (ymin + ymax)/2),
+                   inherit.aes = F, show.legend = F, size = 3, 
+                   segment.colour = "black",segment.size = 0.5,nudge_x = 0.1, nudge_y = 0) + 
+  theme(text=element_text(family="arial"),legend.key=element_blank(),
+        legend.title=element_blank())
+
+if (save) {
+  cairo_pdf(file = "/datadisk/Desktop/Projects/SCRNATAC/scATAC/plots/final/integration//TrajIntegration.Donut.pdf",width = 4, height = 3)
+  print(plot4A)
+  dev.off()
+} else {
+  print(plot4A)
+}
+
+```
+
+# Figure 4B
+```{r}
+# trajectory coordinates
+trajFA = read_csv("/datadisk/Desktop/Projects/SCRNATAC/scATAC/plots/final/traj/FA2_components.csv")
+colnames(trajFA) = c("index","FA1","FA2")
+
+dfATAC = test@meta.data
+dfATAC$index = rownames(dfATAC)
+
+mergeFAATAC = merge(trajFA, dfATAC, by = "index")
+mergeFAATAC$seurat_clusters = factor(mergeFAATAC$seurat_clusters)
+levels(mergeFAATAC$seurat_clusters)[levels(mergeFAATAC$seurat_clusters)=="0"] <- "7"
+mergeFAATAC$seurat_clusters = fct_relevel(mergeFAATAC$seurat_clusters, as.character(seq(1:7)))
+
+mergeFAATAC$predicted.id = factor(mergeFAATAC$predicted.id, levels = labelsOld, labels = labelsNew)
+
+
+plot4Bl = ggplot(mergeFAATAC, aes( x = FA1, y = FA2, colour = predicted.id)) + 
+  geom_point(size = 1, alpha = 1) + 
+  scale_colour_manual(values = coloursassociated) +
+  xlab("FA1") + ylab("FA2") +
+  theme(text=element_text(family="arial"),panel.border=element_blank(), 
+        axis.line = element_line(colour = 'black', size = 1), 
+        axis.ticks = element_blank(),
+        axis.text = element_blank(), 
+        panel.grid.major = element_blank(),
+        panel.grid.minor = element_blank(),
+        panel.background = element_blank(),
+        legend.key=element_blank(),
+        legend.title=element_blank(),
+        legend.text=element_text(size=12)) + 
+  guides(color = guide_legend(override.aes = list(size=5))) + 
+  coord_capped_cart(bottom='right', left='none') 
+
+plot4Br = ggplot(mergeFAATAC) + geom_bar( aes( y = (..count..)/sum(..count..),
+                                     x = seurat_clusters, fill = predicted.id),position="fill", alpha = 1) + 
+  scale_fill_manual(values = coloursassociated) +
+  theme(text=element_text(family="arial"),
+        panel.border=element_blank(), 
+        # axis.line = element_line(colour = 'black', size = 1), 
+        axis.line.y = element_line(colour = 'black', size = 1),
+        axis.ticks = element_blank(),
+        axis.text = element_text(size=10, colour = "black"), 
+        panel.grid.major = element_blank(),
+        panel.grid.minor = element_blank(),
+        panel.background = element_blank(),
+        legend.key=element_blank(),
+        legend.title=element_blank(),
+        legend.text=element_text(size=12, colour = "black")) + 
+  guides(fill = guide_legend(override.aes = list(size=5))) + 
+  coord_capped_cart(left='top', ylim = c(0,1))  + 
+  ylab("Frequency in cluster, %") + 
+  scale_x_discrete(labels = paste0("Cluster",seq(1,7,1))) + xlab("") + 
+  scale_y_continuous(breaks = seq(0,1,0.2), labels = seq(0,1,0.2))  +
+  geom_text(aes( y = sum(..count..)/sum(..count..),
+                 x = seurat_clusters, label=paste0("N = ",..count..)),
+            stat='count', vjust=-1)
+
+if (save) {
+  cairo_pdf(file = "/datadisk/Desktop/Projects/SCRNATAC/scATAC/plots/final/integration//TrajIntegration.FA.pdf",width = 8, height = 6)
+  print(plot4Bl)
+  dev.off()
+
+  cairo_pdf(file = "/datadisk/Desktop/Projects/SCRNATAC/scATAC/plots/final/integration//TrajIntegration.bar.pdf",width = 8, height = 6)
+  print(plot4Br)
+  dev.off()
+
+} else {
+  print(plot4Bl)
+  print(plot4Br)
+}
+
+
+```
+
+# Figure 4A right 
+
+```{r}
+chrom = as.data.frame(t(test@assays$chromvar@data))
+chrom$index = rownames(chrom)
+
+minmaxthis = function(x) { 
+  (x - min(x))/(max(x) - min(x))
+}
+
+TFdf = merge(chrom, mergeFAATAC, by = "index")
+
+
+
+TFsnames = c("GATA1-HUMAN.H11MO.0.A","GATA1-HUMAN.H11MO.1.A","TAL1-HUMAN.H11MO.0.A","TAL1-HUMAN.H11MO.1.A",
+             "CEBPD-HUMAN.H11MO.0.C","IRF8-HUMAN.H11MO.0.B","NFKB1-HUMAN.H11MO.1.B","NFKB2-HUMAN.H11MO.0.B",
+             "REL-HUMAN.H11MO.0.B","RELB-HUMAN.H11MO.0.C","TFE2-HUMAN.H11MO.0.A", "HTF4-HUMAN.H11MO.0.A", 
+             "HXB7-HUMAN.H11MO.0.C", "HXB8-HUMAN.H11MO.0.C", "ID4-HUMAN.H11MO.0.D")
+plot_list = list() 
+
+
+if (save) {
+  cairo_pdf(file = "/datadisk/Desktop/Projects/SCRNATAC/scATAC/plots/final/integration/Boxplot.selected.pdf",
+            width = 8, height = 6, onefile = T)
+  
+    for (x in TFsnames) {
+      print(x)
+      
+      TFactplot = ggplot(TFdf, aes(x = predicted.id, y = TFdf[,x], fill = predicted.id)) + geom_boxplot() + geom_jitter(alpha = .2)+ 
+        # facet_wrap(~seurat_clusters, ncol = 7)  + 
+        xlab("") +  ylab("TF activity") +
+        scale_fill_manual(values = coloursassociated) + 
+        theme(axis.text.x = element_blank(),
+              axis.ticks.x = element_blank()) + 
+        ggtitle(x)
+      
+      
+      print(TFactplot)
+      
+    }
+  dev.off()
+} else {
+      for (x in TFsnames) {
+      print(x)
+      
+      TFactplot = ggplot(TFdf, aes(x = predicted.id, y = TFdf[,x], fill = predicted.id)) + geom_boxplot() + geom_jitter(alpha = .2)+ 
+        # facet_wrap(~seurat_clusters, ncol = 7)  + 
+        xlab("") +  ylab("TF activity") +
+        scale_fill_manual(values = coloursassociated) + 
+        theme(axis.text.x = element_blank(),
+              axis.ticks.x = element_blank()) + 
+        ggtitle(x)
+      
+      
+      print(TFactplot)
+      
+    }
+}
+
+
+
+```
+
+# Figure 4 C-F
+
+```{r}
+TFsnames = c("GATA1-HUMAN.H11MO.0.A","GATA1-HUMAN.H11MO.1.A",
+             "RELB-HUMAN.H11MO.0.C","TFE2-HUMAN.H11MO.0.A", "HTF4-HUMAN.H11MO.0.A", 
+             "ID4-HUMAN.H11MO.0.D")
+
+if (save) {
+  cairo_pdf(file = "/datadisk/Desktop/Projects/SCRNATAC/scATAC/plots/final/integration/BoxplotClusterMPP.selected.pdf",
+          width = 6, height = 6, onefile = T)
+
+for (x in TFsnames) {
+  print(x)
+  # x = "GATA1-HUMAN.H11MO.0.A"
+  TFdf.sel = TFdf[which(TFdf$predicted.id %in% c("HSC/MPPs","HSC/MPPs-Cycle")),]
+  maxValue = ceiling(max(TFdf.sel[,x]))  + 1 
+  minValue = ceiling(min(TFdf.sel[,x]))  - 3 
+
+  TFactplot = ggplot(TFdf.sel, aes(x = seurat_clusters, y = TFdf.sel[,x])) +  # , fill = seurat_clusters
+    geom_boxplot(fill = "grey") + geom_jitter(alpha = .2)+ 
+    # facet_wrap(~seurat_clusters, ncol = 7)  + 
+    xlab("") + ylab("TF activity" ) +
+    # scale_fill_manual(values = coloursassociated) + 
+    theme(# axis.text.x = element_blank(),
+      # axis.ticks.x = element_blank(),
+      panel.border=element_blank(), 
+      axis.line.x = element_line(colour = 'black', size = 1), 
+      axis.line.y = element_line(colour = 'black', size = 1),
+      axis.ticks = element_blank(),
+      axis.text = element_text(size=10, colour = "black"), 
+      panel.grid.major = element_blank(),
+      panel.grid.minor = element_blank(),
+      panel.background = element_blank(),
+      legend.key=element_blank(),
+      legend.title=element_blank(),
+      legend.text=element_text(size=12, colour = "black")) + 
+    geom_text(aes( y = sum(..count..)/sum(..count..) * minValue, #  max(TFdf.sel[,x]),
+                   x = seurat_clusters, label=paste0("N = ",..count..)),
+              stat='count') +
+    scale_x_discrete(labels = paste0("Cluster ", seq(1,length(unique(TFdf.sel$seurat_clusters)),1))) +
+    ggtitle(x)  + 
+    ylim(minValue - 2,maxValue + 2)
+  
+  
+  print(TFactplot)
+  
+}
+
+
+dev.off()
+} else {
+  for (x in TFsnames) {
+  print(x)
+  # x = "GATA1-HUMAN.H11MO.0.A"
+  TFdf.sel = TFdf[which(TFdf$predicted.id %in% c("HSC/MPPs","HSC/MPPs-Cycle")),]
+  maxValue = ceiling(max(TFdf.sel[,x]))  + 1 
+  minValue = ceiling(min(TFdf.sel[,x]))  - 3 
+
+  TFactplot = ggplot(TFdf.sel, aes(x = seurat_clusters, y = TFdf.sel[,x])) +  # , fill = seurat_clusters
+    geom_boxplot(fill = "grey") + geom_jitter(alpha = .2)+ 
+    # facet_wrap(~seurat_clusters, ncol = 7)  + 
+    xlab("") + ylab("TF activity" ) + 
+    # scale_fill_manual(values = coloursassociated) + 
+    theme(# axis.text.x = element_blank(),
+      # axis.ticks.x = element_blank(),
+      panel.border=element_blank(), 
+      axis.line.x = element_line(colour = 'black', size = 1), 
+      axis.line.y = element_line(colour = 'black', size = 1),
+      axis.ticks = element_blank(),
+      axis.text = element_text(size=10, colour = "black"), 
+      panel.grid.major = element_blank(),
+      panel.grid.minor = element_blank(),
+      panel.background = element_blank(),
+      legend.key=element_blank(),
+      legend.title=element_blank(),
+      legend.text=element_text(size=12, colour = "black")) + 
+    geom_text(aes( y = sum(..count..)/sum(..count..) * minValue, #  max(TFdf.sel[,x]),
+                   x = seurat_clusters, label=paste0("N = ",..count..)),
+              stat='count') +
+    scale_x_discrete(labels = paste0("Cluster ", seq(1,length(unique(TFdf.sel$seurat_clusters)),1))) +
+    ggtitle(x)  + 
+    ylim(minValue - 2,maxValue + 2)
+  
+  
+  print(TFactplot)
+  
+}
+
+}
+
+
+```
+
