@@ -66,7 +66,7 @@ The folder <a href="https://gitlab.com/cvejic-group/integrative-scrna-scatac-hum
 - <a href="https://gitlab.com/cvejic-group/integrative-scrna-scatac-human-foetal/-/tree/master/Data/ScanpyObjets">ScanpyObjets</a> contains the `SCANPY`'s objects generated and used in the [Jupyter Notebooks](#notebooks);
 - <a href="https://gitlab.com/cvejic-group/integrative-scrna-scatac-human-foetal/-/tree/master/Data/scATAC_CSV_file_for_Scanpy">scATAC_CSV_file_for_Scanpy</a> contains the `.CSV` files necessary to build the `SCANPY`'s object used to infer the differentiation trajectories of our 3 scATAC-Seq samples.
 
-The raw RNA-Seq data (i.e., fastq files) can be downloaded from ArrayExpress (accession code E-MTAB-9067), while the raw ATAC-Seq data (i.e., fastq files) can be downloaded from ArrayExpress (accession code E-MTAB-9068).
+The raw RNA-Seq data (i.e., fastq files) can be downloaded from ArrayExpress (accession code X-XXXX-0000), while the raw ATAC-Seq data (i.e., fastq files) can be downloaded from ArrayExpress (accession code Y-YYYY-0000).
 
 ## <a name="metadata"></a>Metadata ##
 
