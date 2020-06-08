@@ -485,7 +485,7 @@ class scRNA_functions:
 				cl            = adata[adata.obs[group_by] == name]
 				geneExp_cl    = cl.raw.X[:, cl.var.index == gene]
 				geneExp_cl    = np.array(geneExp_cl[geneExp_cl > 0]).flatten()
-				percentage_cl = 100*(len(geneExp_cl)/adata.n_obs)
+				percentage_cl = 100*(len(geneExp_cl)/cl.n_obs)
 				
 				matrix[row][col] = percentage_cl
 		
