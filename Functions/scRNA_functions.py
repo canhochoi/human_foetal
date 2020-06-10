@@ -903,7 +903,7 @@ class scRNA_functions:
 			try:
 				palette = adata.uns[variable+"_colors"]
 			except:
-				palette = None
+				palette = sns.color_palette("deep")
 		else:
 			if isinstance(palette[0], tuple):
 				palette = self.__rgb2hex(palette)
@@ -923,8 +923,11 @@ class scRNA_functions:
 							cols=cols,
 							specs=[[{'type':'domain'}]*cols]*rows,
 							subplot_titles=keys)
+
+		variables = adata.obs[variable].cat.categories.tolist()
 		
-		variables = sorted(adata.obs[variable].unique().tolist())
+		colorsDict = dict(zip(variables, palette))
+		
 		for r in range(0, rows):
 			for c in range(0, cols):
 				idx = r*cols + c
@@ -940,37 +943,31 @@ class scRNA_functions:
 								  r+1, c+1)
 				else:
 					colors = []
-					
+
 					for v in df[variable]:
-						for i,v1 in enumerate(variables):
-							if v == v1:
-								colors.append(palette[i%len(palette)])
-					
+						colors.append(colorsDict[v])
+
 					fig.add_trace(go.Pie(labels=df[variable],
 										 values=df["Counts"],
 										 marker_colors=colors),
 								  r+1, c+1)
-					
+
 
 		# Use `hole` to create a donut-like pie chart
 		fig.update_traces(hole=.4, hoverinfo="label+value")
-		
+
 		if 500*cols > 1000:
 			width = 1000
 		else:
 			width = 500*cols
-		
-		offset = 0.01
-		if len(np.unique(adata.obs[variable])) > 6:
-			offset = len(np.unique(adata.obs[variable]))/1000.
+
 
 		fig.update_layout(
 			height=rows*600, width=width,
 			title_text=variable,
-			legend=dict(orientation="h", x=0.2, y=1.0+offset))
+			legend=dict(orientation="h", x=0., y=0.))
 
 		fig.show()
-
 
 	def PCA_ElbowPlot(self, adata, n_pcs=50, log=True, width=16, height=8):
 
