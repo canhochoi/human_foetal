@@ -417,34 +417,55 @@ class scRNA_functions:
 	
 
 	# Merging clusters using a user defined dictionary
-	def mergeClusters(self, adata, newName=None, labels={}, cluster=None, verbose=False):
-
-		toExit = False
+	def mergeClusters(self, adata, newName=None, labels=None, cluster=None, verbose=False):
 
 		# Checking if the cluster is not None
 		if cluster is None:
-			print(" * Warning! None for cluster is an invalide column of .obs, please provide one of the column in .obs")
+			print(" * Error! None for 'cluster' is an invalide column of .obs, please provide one of the column in .obs")
 			toExit = True
 
 		# Checking if the desidered group is in the .obs structure
 		if cluster not in adata.obs.columns.tolist():
-			print(" * Error! %s for cluster is an invalide column of .obs, please provide one of the column in .obs"%cluster)
+			print(" * Error! %s for 'cluster' is an invalide column of .obs, please provide one of the column in .obs"%cluster)
+			toExit = True
+		
+		if toExit:
+			return
+
+		mergeGroups(adata, newName = newName, labels=labels, group_by=cluster, verbose=verbose)
+
+	def mergeGroups(self, adata, newName=None, labels=None, group_by=None, verbose=False):
+
+		toExit = False
+
+		if labels is None:
+			print(" * Error! None for 'labels' is invalid. Please provide a dictionary with old and new categories")
+			toExit = True
+
+		# Checking if the cluster is not None
+		if group_by is None:
+			print(" * Error! None for 'group_by' is an invalide column of .obs, please provide one of the column in .obs")
+			toExit = True
+
+		# Checking if the desidered group is in the .obs structure
+		if group_by not in adata.obs.columns.tolist():
+			print(" * Error! %s for 'group_by' is an invalide column of .obs, please provide one of the column in .obs"%group_by)
 			toExit = True
 		
 		if toExit:
 			return
 		
 		if newName is None:
-			newName = cluster + "_merged"
+			newName = group_by + "_merged"
 		
 		if verbose:
-			print(" * Merging clusters and renaming (column %s) ... "%newName)
+			print(" * Merging groups and renaming (column %s) ... "%newName)
 		 
-		adata.obs[newName] = adata.obs[cluster]
+		adata.obs[newName] = adata.obs[group_by]
 
 		for label in labels:
 		
-			old  = adata.obs[newName][adata.obs[cluster] == label]
+			old  = adata.obs[newName][adata.obs[group_by] == label]
 			new  = str(labels[label])
 			
 			if verbose:
@@ -455,7 +476,7 @@ class scRNA_functions:
 		adata.obs[newName] = adata.obs[newName].astype('category')
 		
 		if verbose:
-			print(" *  Clusters merged")
+			print(" *  Groups merged")
 	
 
 	# Looking at the expression of genes provided by the user cluster by cluster
