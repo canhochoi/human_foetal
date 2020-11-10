@@ -1,0 +1,395 @@
+HGNC ID	Approved symbol	Approved name	Status	Locus type	Previous symbols	Synonyms	Chromosome	NCBI Gene ID	Ensembl gene ID	Vega gene ID	Group ID	Group name
+HGNC:1634	CD1A	CD1a molecule	Approved	gene with protein product	CD1		1q23.1	909	ENSG00000158477	OTTHUMG00000017512	471	CD molecules
+HGNC:1635	CD1B	CD1b molecule	Approved	gene with protein product	CD1		1q23.1	910	ENSG00000158485	OTTHUMG00000017513	471	CD molecules
+HGNC:1636	CD1C	CD1c molecule	Approved	gene with protein product	CD1		1q23.1	911	ENSG00000158481	OTTHUMG00000017514	471	CD molecules
+HGNC:1637	CD1D	CD1d molecule	Approved	gene with protein product			1q23.1	912	ENSG00000158473	OTTHUMG00000022436	471	CD molecules
+HGNC:1638	CD1E	CD1e molecule	Approved	gene with protein product			1q23.1	913	ENSG00000158488	OTTHUMG00000017515	471	CD molecules
+HGNC:1639	CD2	CD2 molecule	Approved	gene with protein product	SRBC		1p13.1	914	ENSG00000116824	OTTHUMG00000022750	471	CD molecules
+HGNC:1673	CD3D	CD3d molecule	Approved	gene with protein product	T3D		11q23.3	915	ENSG00000167286	OTTHUMG00000166970	471	CD molecules
+HGNC:1674	CD3E	CD3e molecule	Approved	gene with protein product			11q23.3	916	ENSG00000198851	OTTHUMG00000166968	471	CD molecules
+HGNC:1675	CD3G	CD3g molecule	Approved	gene with protein product			11q23.3	917	ENSG00000160654	OTTHUMG00000166971	471	CD molecules
+HGNC:1678	CD4	CD4 molecule	Approved	gene with protein product			12p13.31	920	ENSG00000010610	OTTHUMG00000168514	471	CD molecules
+HGNC:1685	CD5	CD5 molecule	Approved	gene with protein product	LEU1	T1	11q12.2	921	ENSG00000110448	OTTHUMG00000167825	471	CD molecules
+HGNC:1691	CD6	CD6 molecule	Approved	gene with protein product		Tp120	11q12.2	923	ENSG00000013725	OTTHUMG00000167823	471	CD molecules
+HGNC:1695	CD7	CD7 molecule	Approved	gene with protein product		GP40, LEU-9, TP41, Tp40	17q25.3	924	ENSG00000173762	OTTHUMG00000178662	471	CD molecules
+HGNC:1706	CD8A	CD8a molecule	Approved	gene with protein product	CD8		2p11.2	925	ENSG00000153563	OTTHUMG00000130265	471	CD molecules
+HGNC:1707	CD8B	CD8b molecule	Approved	gene with protein product	CD8B1		2p11.2	926	ENSG00000172116	OTTHUMG00000130264	471	CD molecules
+HGNC:1709	CD9	CD9 molecule	Approved	gene with protein product	MIC3	BA2, P24, TSPAN29, MRP-1	12p13.31	928	ENSG00000010278	OTTHUMG00000044400	471	CD molecules
+HGNC:7154	MME	membrane metalloendopeptidase	Approved	gene with protein product		CALLA, CD10, NEP	3q25.2	4311	ENSG00000196549	OTTHUMG00000158455	471	CD molecules
+HGNC:6148	ITGAL	integrin subunit alpha L	Approved	gene with protein product	CD11A	LFA-1	16p11.2	3683	ENSG00000005844	OTTHUMG00000176964	471	CD molecules
+HGNC:6149	ITGAM	integrin subunit alpha M	Approved	gene with protein product	CR3A, CD11B	MAC-1, CD11b	16p11.2	3684	ENSG00000169896	OTTHUMG00000176612	471	CD molecules
+HGNC:6152	ITGAX	integrin subunit alpha X	Approved	gene with protein product	CD11C	CD11c	16p11.2	3687	ENSG00000140678	OTTHUMG00000132465	471	CD molecules
+HGNC:6146	ITGAD	integrin subunit alpha D	Approved	gene with protein product		CD11d, ADB2	16p11.2	3681	ENSG00000156886	OTTHUMG00000176614	471	CD molecules
+HGNC:500	ANPEP	alanyl aminopeptidase, membrane	Approved	gene with protein product	CD13, PEPN	LAP1, gp150, p150	15q26.1	290	ENSG00000166825	OTTHUMG00000149814	471	CD molecules
+HGNC:1628	CD14	CD14 molecule	Approved	gene with protein product			5q31.3	929	ENSG00000170458	OTTHUMG00000129507	471	CD molecules
+HGNC:4015	FUT4	fucosyltransferase 4	Approved	gene with protein product	CD15, FCT3A, ELFT	FUC-TIV	11q21	2526	ENSG00000196371	OTTHUMG00000167795	471	CD molecules
+HGNC:3619	FCGR3A	Fc fragment of IgG receptor IIIa	Approved	gene with protein product	FCGR3, FCG3	CD16, CD16a	1q23.3	2214	ENSG00000203747	OTTHUMG00000034466	471	CD molecules
+HGNC:3620	FCGR3B	Fc fragment of IgG receptor IIIb	Approved	gene with protein product	FCGR3, FCG3	CD16, CD16b	1q23.3	2215	ENSG00000162747	OTTHUMG00000074099	471	CD molecules
+HGNC:6155	ITGB2	integrin subunit beta 2	Approved	gene with protein product	CD18, MFI7	LFA-1, MAC-1	21q22.3	3689	ENSG00000160255	OTTHUMG00000090257	471	CD molecules
+HGNC:1633	CD19	CD19 molecule	Approved	gene with protein product			16p11.2	930	ENSG00000177455	OTTHUMG00000097049	471	CD molecules
+HGNC:7315	MS4A1	membrane spanning 4-domains A1	Approved	gene with protein product	CD20	B1, Bp35, MS4A2	11q12.2	931	ENSG00000156738	OTTHUMG00000167614	471	CD molecules
+HGNC:2336	CR2	complement C3d receptor 2	Approved	gene with protein product		CD21, C3DR	1q32.2	1380	ENSG00000117322	OTTHUMG00000036307	471	CD molecules
+HGNC:1643	CD22	CD22 molecule	Approved	gene with protein product		SIGLEC-2, SIGLEC2	19q13.12	933	ENSG00000012124	OTTHUMG00000183298	471	CD molecules
+HGNC:3612	FCER2	Fc fragment of IgE receptor II	Approved	gene with protein product	CD23A, FCE2	CLEC4J, CD23	19p13.2	2208	ENSG00000104921	OTTHUMG00000182517	471	CD molecules
+HGNC:1645	CD24	CD24 molecule	Approved	gene with protein product		CD24A	6q21	100133941	ENSG00000272398	OTTHUMG00000188439	471	CD molecules
+HGNC:6008	IL2RA	interleukin 2 receptor subunit alpha	Approved	gene with protein product	IL2R, IDDM10	CD25	10p15.1	3559	ENSG00000134460	OTTHUMG00000017616	471	CD molecules
+HGNC:3009	DPP4	dipeptidyl peptidase 4	Approved	gene with protein product	CD26, ADCP2	DPPIV	2q24.2	1803	ENSG00000197635	OTTHUMG00000132056	471	CD molecules
+HGNC:11922	CD27	CD27 molecule	Approved	gene with protein product	TNFRSF7	S152, Tp55	12p13.31	939	ENSG00000139193	OTTHUMG00000168316	471	CD molecules
+HGNC:1653	CD28	CD28 molecule	Approved	gene with protein product			2q33.2	940	ENSG00000178562	OTTHUMG00000132878	471	CD molecules
+HGNC:2505	CTLA4	cytotoxic T-lymphocyte associated protein 4	Approved	gene with protein product	CELIAC3, IDDM12	CD152, CD, GSE, CTLA-4	2q33.2	1493	ENSG00000163599	OTTHUMG00000132877	471	CD molecules
+HGNC:6153	ITGB1	integrin subunit beta 1	Approved	gene with protein product	FNRB, MSK12, MDF2	CD29, GPIIA	10p11.22	3688	ENSG00000150093	OTTHUMG00000017928	471	CD molecules
+HGNC:11923	TNFRSF8	TNF receptor superfamily member 8	Approved	gene with protein product	CD30, D1S166E	KI-1	1p36.22	943	ENSG00000120949	OTTHUMG00000001827	471	CD molecules
+HGNC:8823	PECAM1	platelet and endothelial cell adhesion molecule 1	Approved	gene with protein product		CD31	17q23.3	5175	ENSG00000261371	OTTHUMG00000175829	471	CD molecules
+HGNC:3616	FCGR2A	Fc fragment of IgG receptor IIa	Approved	gene with protein product	FCG2, FCGR2A1, FCGR2	CD32, CD32A, IGFR2, CDw32	1q23.3	2212	ENSG00000143226	OTTHUMG00000034469	471	CD molecules
+HGNC:3618	FCGR2B	Fc fragment of IgG receptor IIb	Approved	gene with protein product	FCG2, FCGR2	CD32, CD32B	1q23.3	2213	ENSG00000072694	OTTHUMG00000034470	471	CD molecules
+HGNC:15626	FCGR2C	Fc fragment of IgG receptor IIc (gene/pseudogene)	Approved	gene with protein product		hFcRII-C, CD32C	1q23.3	9103	ENSG00000244682	OTTHUMG00000074101	471	CD molecules
+HGNC:1659	CD33	CD33 molecule	Approved	gene with protein product		SIGLEC3, SIGLEC-3, p67, FLJ00391	19q13.41	945	ENSG00000105383	OTTHUMG00000182891	471	CD molecules
+HGNC:1662	CD34	CD34 molecule	Approved	gene with protein product			1q32.2	947	ENSG00000174059	OTTHUMG00000036565	471	CD molecules
+HGNC:2334	CR1	complement C3b/C4b receptor 1 (Knops blood group)	Approved	gene with protein product		CD35, KN	1q32.2	1378	ENSG00000203710	OTTHUMG00000036311	471	CD molecules
+HGNC:1663	CD36	CD36 molecule	Approved	gene with protein product		SCARB3, GPIV, FAT, GP4, GP3B	7q21.11	948	ENSG00000135218	OTTHUMG00000155383	471	CD molecules
+HGNC:1666	CD37	CD37 molecule	Approved	gene with protein product		TSPAN26	19q13.33	951	ENSG00000104894	OTTHUMG00000183183	471	CD molecules
+HGNC:1667	CD38	CD38 molecule	Approved	gene with protein product			4p15.32	952	ENSG00000004468	OTTHUMG00000048206	471	CD molecules
+HGNC:3363	ENTPD1	ectonucleoside triphosphate diphosphohydrolase 1	Approved	gene with protein product	CD39	NTPDase-1, ATPDase, SPG64	10q24.1	953	ENSG00000138185	OTTHUMG00000018818	471	CD molecules
+HGNC:11919	CD40	CD40 molecule	Approved	gene with protein product	TNFRSF5	p50, Bp50	20q13.12	958	ENSG00000101017	OTTHUMG00000033053	471	CD molecules
+HGNC:6138	ITGA2B	integrin subunit alpha 2b	Approved	gene with protein product	GP2B	CD41B, CD41, PPP1R93	17q21.31	3674	ENSG00000005961	OTTHUMG00000177935	471	CD molecules
+HGNC:4444	GP9	glycoprotein IX platelet	Approved	gene with protein product		CD42a, GPIX	3q21.3	2815	ENSG00000169704	OTTHUMG00000159944	471	CD molecules
+HGNC:4439	GP1BA	glycoprotein Ib platelet subunit alpha	Approved	gene with protein product	GP1B	CD42b, GPIbalpha	17p13.2	2811	ENSG00000185245	OTTHUMG00000177946	471	CD molecules
+HGNC:4440	GP1BB	glycoprotein Ib platelet subunit beta	Approved	gene with protein product		CD42c, GPIbbeta	22q11.21	2812	ENSG00000203618	OTTHUMG00000150397	471	CD molecules
+HGNC:4443	GP5	glycoprotein V platelet	Approved	gene with protein product		CD42d	3q29	2814	ENSG00000178732	OTTHUMG00000150345	471	CD molecules
+HGNC:11249	SPN	sialophorin	Approved	gene with protein product		LSN, CD43, GPL115	16p11.2	6693	ENSG00000197471	OTTHUMG00000097765	471	CD molecules
+HGNC:1681	CD44	CD44 molecule (Indian blood group)	Approved	gene with protein product	MIC4, MDU2, MDU3	IN, MC56, Pgp1, CD44R, HCELL, CSPG8	11p13	960	ENSG00000026508	OTTHUMG00000044388	471	CD molecules
+HGNC:9666	PTPRC	protein tyrosine phosphatase receptor type C	Approved	gene with protein product	CD45	LCA, T200, GP180	1q31.3-q32.1	5788	ENSG00000081237	OTTHUMG00000035702	471	CD molecules
+HGNC:6953	CD46	CD46 molecule	Approved	gene with protein product	MIC10, MCP	TRA2.10, MGC26544, TLX	1q32.2	4179	ENSG00000117335	OTTHUMG00000036397	471	CD molecules
+HGNC:1682	CD47	CD47 molecule	Approved	gene with protein product	MER6	IAP, OA3	3q13.12	961	ENSG00000196776	OTTHUMG00000044216	471	CD molecules
+HGNC:1683	CD48	CD48 molecule	Approved	gene with protein product	BCM1	BLAST, mCD48, hCD48, SLAMF2	1q23.3	962	ENSG00000117091	OTTHUMG00000024009	471	CD molecules
+HGNC:6134	ITGA1	integrin subunit alpha 1	Approved	gene with protein product		VLA1, CD49a	5q11.2	3672	ENSG00000213949	OTTHUMG00000131163	471	CD molecules
+HGNC:6137	ITGA2	integrin subunit alpha 2	Approved	gene with protein product	CD49B	CD49b	5q11.2	3673	ENSG00000164171	OTTHUMG00000131165	471	CD molecules
+HGNC:6139	ITGA3	integrin subunit alpha 3	Approved	gene with protein product	MSK18	CD49c, VLA3a, VCA-2, GAP-B3	17q21.33	3675	ENSG00000005884	OTTHUMG00000161890	471	CD molecules
+HGNC:6140	ITGA4	integrin subunit alpha 4	Approved	gene with protein product	CD49D	CD49d	2q31.3	3676	ENSG00000115232	OTTHUMG00000154212	471	CD molecules
+HGNC:6141	ITGA5	integrin subunit alpha 5	Approved	gene with protein product	FNRA	CD49e	12q13.13	3678	ENSG00000161638	OTTHUMG00000169841	471	CD molecules
+HGNC:6142	ITGA6	integrin subunit alpha 6	Approved	gene with protein product		CD49f	2q31.1	3655	ENSG00000091409	OTTHUMG00000132277	471	CD molecules
+HGNC:5346	ICAM3	intercellular adhesion molecule 3	Approved	gene with protein product		CDW50, ICAM-R, CD50	19p13.2	3385	ENSG00000076662	OTTHUMG00000180410	471	CD molecules
+HGNC:6150	ITGAV	integrin subunit alpha V	Approved	gene with protein product	VNRA, MSK8, VTNR	CD51	2q32.1	3685	ENSG00000138448	OTTHUMG00000132635	471	CD molecules
+HGNC:1804	CD52	CD52 molecule	Approved	gene with protein product	CDW52	HE5, EDDM5	1p36.11	1043	ENSG00000169442	OTTHUMG00000003491	471	CD molecules
+HGNC:1686	CD53	CD53 molecule	Approved	gene with protein product	MOX44	TSPAN25	1p13.3	963	ENSG00000143119	OTTHUMG00000048020	471	CD molecules
+HGNC:5344	ICAM1	intercellular adhesion molecule 1	Approved	gene with protein product		BB2, CD54	19p13.2	3383	ENSG00000090339	OTTHUMG00000180403	471	CD molecules
+HGNC:2665	CD55	CD55 molecule (Cromer blood group)	Approved	gene with protein product	DAF	CR, TC, CROM	1q32.2	1604	ENSG00000196352	OTTHUMG00000036255	471	CD molecules
+HGNC:7656	NCAM1	neural cell adhesion molecule 1	Approved	gene with protein product		NCAM, CD56	11q23.2	4684	ENSG00000149294	OTTHUMG00000167196	471	CD molecules
+HGNC:921	B3GAT1	beta-1,3-glucuronyltransferase 1	Approved	gene with protein product	CD57, LEU7	GlcAT-P, HNK-1, NK-1	11q25	27087	ENSG00000109956	OTTHUMG00000167180	471	CD molecules
+HGNC:1688	CD58	CD58 molecule	Approved	gene with protein product	LFA3		1p13.1	965	ENSG00000116815	OTTHUMG00000022749	471	CD molecules
+HGNC:1689	CD59	CD59 molecule (CD59 blood group)	Approved	gene with protein product	MIC11, MIN1, MSK21, MIN2, MIN3	16.3A5, EJ16, EJ30, EL32, G344, p18-20	11p13	966	ENSG00000085063	OTTHUMG00000166270	471	CD molecules
+HGNC:6156	ITGB3	integrin subunit beta 3	Approved	gene with protein product	GP3A	CD61, GPIIIa	17q21.32	3690	ENSG00000259207	OTTHUMG00000171956	471	CD molecules
+HGNC:10718	SELE	selectin E	Approved	gene with protein product	ELAM1, ELAM	ESEL, CD62E	1q24.2	6401	ENSG00000007908	OTTHUMG00000034851	471	CD molecules
+HGNC:10720	SELL	selectin L	Approved	gene with protein product	LYAM1, LNHR	LSEL, LAM1, LAM-1, hLHRc, Leu-8, Lyam-1, PLNHR, CD62L	1q24.2	6402	ENSG00000188404	OTTHUMG00000034809	471	CD molecules
+HGNC:10721	SELP	selectin P	Approved	gene with protein product	GRMP	CD62, PSEL, PADGEM, GMP140, CD62P	1q24.2	6403	ENSG00000174175	OTTHUMG00000034685	471	CD molecules
+HGNC:1692	CD63	CD63 molecule	Approved	gene with protein product	MLA1	ME491, TSPAN30	12q13.2	967	ENSG00000135404	OTTHUMG00000170454	471	CD molecules
+HGNC:3613	FCGR1A	Fc fragment of IgG receptor Ia	Approved	gene with protein product		CD64, CD64A	1q21.2	2209	ENSG00000150337	OTTHUMG00000012089	471	CD molecules
+HGNC:1814	CEACAM1	carcinoembryonic antigen related cell adhesion molecule 1	Approved	gene with protein product	BGP	BGP1, CD66a	19q13.2	634	ENSG00000079385	OTTHUMG00000151078	471	CD molecules
+HGNC:1820	CEACAM8	carcinoembryonic antigen related cell adhesion molecule 8	Approved	gene with protein product	CGM6	CD66b	19q13.2	1088	ENSG00000124469	OTTHUMG00000151124	471	CD molecules
+HGNC:1818	CEACAM6	carcinoembryonic antigen related cell adhesion molecule 6	Approved	gene with protein product	NCA	CD66c	19q13.2	4680	ENSG00000086548	OTTHUMG00000151064	471	CD molecules
+HGNC:1815	CEACAM3	carcinoembryonic antigen related cell adhesion molecule 3	Approved	gene with protein product	CGM1	CD66d	19q13.2	1084	ENSG00000170956	OTTHUMG00000150142	471	CD molecules
+HGNC:1817	CEACAM5	carcinoembryonic antigen related cell adhesion molecule 5	Approved	gene with protein product	CEA	CD66e	19q13.2	1048	ENSG00000105388	OTTHUMG00000151061	471	CD molecules
+HGNC:9514	PSG1	pregnancy specific beta-1-glycoprotein 1	Approved	gene with protein product	PSBG1	PSGGA, CD66f, PBG1	19q13.2	5669	ENSG00000231924	OTTHUMG00000151123	471	CD molecules
+HGNC:1693	CD68	CD68 molecule	Approved	gene with protein product		SCARD1, macrosialin, GP110, DKFZp686M18236, LAMP4	17p13.1	968	ENSG00000129226	OTTHUMG00000108146	471	CD molecules
+HGNC:1694	CD69	CD69 molecule	Approved	gene with protein product		CLEC2C	12p13.31	969	ENSG00000110848	OTTHUMG00000168481	471	CD molecules
+HGNC:11937	CD70	CD70 molecule	Approved	gene with protein product	CD27LG, TNFSF7	CD27L	19p13.3	970		OTTHUMG00000181834	471	CD molecules
+HGNC:11763	TFRC	transferrin receptor	Approved	gene with protein product		CD71, TFR1, p90	3q29	7037	ENSG00000072274	OTTHUMG00000155714	471	CD molecules
+HGNC:1696	CD72	CD72 molecule	Approved	gene with protein product		LYB2, CD72b	9p13.3	971	ENSG00000137101	OTTHUMG00000019870	471	CD molecules
+HGNC:8021	NT5E	5'-nucleotidase ecto	Approved	gene with protein product	NT5	CD73, eN, eNT, CALJA	6q14.3	4907	ENSG00000135318	OTTHUMG00000015139	471	CD molecules
+HGNC:1697	CD74	CD74 molecule	Approved	gene with protein product	DHLAG		5q33.1	972	ENSG00000019582	OTTHUMG00000163559	471	CD molecules
+HGNC:1698	CD79A	CD79a molecule	Approved	gene with protein product	IGA	MB-1	19q13.2	973	ENSG00000105369	OTTHUMG00000182678	471	CD molecules
+HGNC:1699	CD79B	CD79b molecule	Approved	gene with protein product	IGB	B29	17q23.3	974	ENSG00000007312	OTTHUMG00000172294	471	CD molecules
+HGNC:1700	CD80	CD80 molecule	Approved	gene with protein product	CD28LG, CD28LG1	B7.1, B7-1	3q13.33	941	ENSG00000121594	OTTHUMG00000159419	471	CD molecules
+HGNC:1701	CD81	CD81 molecule	Approved	gene with protein product	TAPA1	TAPA-1, TSPAN28	11p15.5	975	ENSG00000110651	OTTHUMG00000009892	471	CD molecules
+HGNC:6210	CD82	CD82 molecule	Approved	gene with protein product	ST6, KAI1	R2, IA4, TSPAN27	11p11.2	3732	ENSG00000085117	OTTHUMG00000166472	471	CD molecules
+HGNC:1703	CD83	CD83 molecule	Approved	gene with protein product		HB15, BL11	6p23	9308	ENSG00000112149	OTTHUMG00000014283	471	CD molecules
+HGNC:1704	CD84	CD84 molecule	Approved	gene with protein product		SLAMF5, hCD84, mCD84	1q23.3	8832	ENSG00000066294	OTTHUMG00000022788	471	CD molecules
+HGNC:6607	LILRB3	leukocyte immunoglobulin like receptor B3	Approved	gene with protein product		LIR-3, HL9, ILT5, LIR3, CD85a, PIRB, PIR-B	19q13.42	11025	ENSG00000204577	OTTHUMG00000066626	471	CD molecules
+HGNC:15495	LILRA6	leukocyte immunoglobulin like receptor A6	Approved	gene with protein product	LILRB6	ILT8, CD85b	19q13.42	79168	ENSG00000244482	OTTHUMG00000066635	471	CD molecules
+HGNC:6609	LILRB5	leukocyte immunoglobulin like receptor B5	Approved	gene with protein product		LIR-8, LIR8, CD85c	19q13.4	10990	ENSG00000105609	OTTHUMG00000066636	471	CD molecules
+HGNC:6606	LILRB2	leukocyte immunoglobulin like receptor B2	Approved	gene with protein product		LIR-2, ILT4, MIR-10, LIR2, CD85d, MIR10	19q13.4	10288	ENSG00000131042	OTTHUMG00000064896	471	CD molecules
+HGNC:6604	LILRA3	leukocyte immunoglobulin like receptor A3	Approved	gene with protein product		LIR-4, HM43, ILT6, HM31, LIR4, CD85e	19q13.4 alternate reference locus	11026			471	CD molecules
+HGNC:16309	LILRA5	leukocyte immunoglobulin like receptor A5	Approved	gene with protein product	LILRB7	ILT11, LIR9, CD85, CD85f	19q13.42	353514	ENSG00000187116	OTTHUMG00000065357	471	CD molecules
+HGNC:15503	LILRA4	leukocyte immunoglobulin like receptor A4	Approved	gene with protein product		ILT7, CD85g	19q13.42	23547	ENSG00000239961	OTTHUMG00000065355	471	CD molecules
+HGNC:6603	LILRA2	leukocyte immunoglobulin like receptor A2	Approved	gene with protein product		LIR-7, ILT1, CD85h, LIR7	19q13.4	11027	ENSG00000239998	OTTHUMG00000065703	471	CD molecules
+HGNC:6602	LILRA1	leukocyte immunoglobulin like receptor A1	Approved	gene with protein product		LIR-6, CD85i, LIR6	19q13.42	11024	ENSG00000104974	OTTHUMG00000065701	471	CD molecules
+HGNC:6605	LILRB1	leukocyte immunoglobulin like receptor B1	Approved	gene with protein product		LIR-1, ILT2, MIR-7, CD85, LIR1, CD85j, PIRB, PIR-B	19q13.42	10859	ENSG00000104972	OTTHUMG00000065695	471	CD molecules
+HGNC:6608	LILRB4	leukocyte immunoglobulin like receptor B4	Approved	gene with protein product		LIR-5, ILT3, HM18, LIR5, CD85k	19q13.42	11006	ENSG00000186818	OTTHUMG00000065879	471	CD molecules
+HGNC:15496	LILRP1	leukocyte immunoglobulin-like receptor pseudogene 1	Approved	pseudogene		ILT9, CD85l, LILRA6P	19q13.42	79167	ENSG00000186152	OTTHUMG00000065881	471	CD molecules
+HGNC:15497	LILRP2	leukocyte immunoglobulin-like receptor pseudogene 2	Approved	pseudogene		ILT10, CD85m	19q13.42	79166	ENSG00000170858	OTTHUMG00000065886	471	CD molecules
+HGNC:1705	CD86	CD86 molecule	Approved	gene with protein product	CD28LG2	B7.2, B7-2	3q13.33	942	ENSG00000114013	OTTHUMG00000159482	471	CD molecules
+HGNC:9053	PLAUR	plasminogen activator, urokinase receptor	Approved	gene with protein product		URKR, UPAR, CD87	19q13	5329	ENSG00000011422	OTTHUMG00000182778	471	CD molecules
+HGNC:1338	C5AR1	complement C5a receptor 1	Approved	gene with protein product	C5R1	C5A, C5AR, CD88	19q13.32	728	ENSG00000197405	OTTHUMG00000183504	471	CD molecules
+HGNC:3608	FCAR	Fc fragment of IgA receptor	Approved	gene with protein product		CD89	19q13.42	2204	ENSG00000186431	OTTHUMG00000065936	471	CD molecules
+HGNC:11801	THY1	Thy-1 cell surface antigen	Approved	gene with protein product		CD90	11q23.3	7070	ENSG00000154096	OTTHUMG00000166202	471	CD molecules
+HGNC:6692	LRP1	LDL receptor related protein 1	Approved	gene with protein product	APR, A2MR, IGFBP3R1, IGFBP-3R	LRP, CD91, LRP1A, APOER	12q13.3	4035	ENSG00000123384	OTTHUMG00000044412	471	CD molecules
+HGNC:18798	SLC44A1	solute carrier family 44 member 1	Approved	gene with protein product	CDW92	CDw92, CTL1, CHTL1, CD92	9q31.1-q31.2	23446	ENSG00000070214	OTTHUMG00000020421	471	CD molecules
+HGNC:15855	CD93	CD93 molecule	Approved	gene with protein product	MXRA4, C1QR1	C1qRP, C1qR(P), dJ737E23.1, CDw93, ECSM3	20p11.21	22918	ENSG00000125810	OTTHUMG00000032058	471	CD molecules
+HGNC:6378	KLRD1	killer cell lectin like receptor D1	Approved	gene with protein product	CD94		12p13	3824	ENSG00000134539	OTTHUMG00000168419	471	CD molecules
+HGNC:11920	FAS	Fas cell surface death receptor	Approved	gene with protein product	FAS1, APT1, TNFRSF6	CD95, APO-1	10q23.31	355	ENSG00000026103	OTTHUMG00000018701	471	CD molecules
+HGNC:16892	CD96	CD96 molecule	Approved	gene with protein product		TACTILE	3q13.13-q13.2	10225	ENSG00000153283	OTTHUMG00000159275	471	CD molecules
+HGNC:1711	ADGRE5	adhesion G protein-coupled receptor E5	Approved	gene with protein product	CD97	TM7LN1	19p13.12	976	ENSG00000123146	OTTHUMG00000182166	471	CD molecules
+HGNC:11063	SLC7A5	solute carrier family 7 member 5	Approved	gene with protein product		LAT1, E16, D16S469E, MPE16, CD98	16q24.2	8140	ENSG00000103257	OTTHUMG00000137658	471	CD molecules
+HGNC:7082	CD99	CD99 molecule (Xg blood group)	Approved	gene with protein product	MIC2		Xp22.32 and Yp11.3	4267	ENSG00000002586	OTTHUMG00000021073	471	CD molecules
+HGNC:10732	SEMA4D	semaphorin 4D	Approved	gene with protein product	SEMAJ, C9orf164	CD100, coll-4, FLJ39737	9q22.2	10507	ENSG00000187764	OTTHUMG00000020185	471	CD molecules
+HGNC:5949	CD101	CD101 molecule	Approved	gene with protein product	IGSF2	V7	1p13.1	9398	ENSG00000134256	OTTHUMG00000012029	471	CD molecules
+HGNC:5345	ICAM2	intercellular adhesion molecule 2	Approved	gene with protein product		CD102	17q23.3	3384	ENSG00000108622	OTTHUMG00000178865	471	CD molecules
+HGNC:6147	ITGAE	integrin subunit alpha E	Approved	gene with protein product		CD103, HUMINAE	17p13.2	3682	ENSG00000083457	OTTHUMG00000177634	471	CD molecules
+HGNC:6158	ITGB4	integrin subunit beta 4	Approved	gene with protein product		CD104	17q25.1	3691	ENSG00000132470	OTTHUMG00000179814	471	CD molecules
+HGNC:3349	ENG	endoglin	Approved	gene with protein product	ORW1, ORW	END, HHT1, CD105	9q34.11	2022	ENSG00000106991	OTTHUMG00000020723	471	CD molecules
+HGNC:12663	VCAM1	vascular cell adhesion molecule 1	Approved	gene with protein product		CD106	1p21.2	7412	ENSG00000162692	OTTHUMG00000010982	471	CD molecules
+HGNC:6499	LAMP1	lysosomal associated membrane protein 1	Approved	gene with protein product		CD107a	13q34	3916	ENSG00000185896	OTTHUMG00000017380	471	CD molecules
+HGNC:6501	LAMP2	lysosomal associated membrane protein 2	Approved	gene with protein product		CD107b	Xq24	3920	ENSG00000005893	OTTHUMG00000022301	471	CD molecules
+HGNC:10741	SEMA7A	semaphorin 7A (John Milton Hagen blood group)	Approved	gene with protein product	SEMAL	H-Sema-L, CD108	15q24.1	8482	ENSG00000138623	OTTHUMG00000139000	471	CD molecules
+HGNC:21685	CD109	CD109 molecule	Approved	gene with protein product		FLJ38569, DKFZp762L1111, CPAMD7	6q13	135228	ENSG00000156535	OTTHUMG00000015040	471	CD molecules
+HGNC:7217	MPL	MPL proto-oncogene, thrombopoietin receptor	Approved	gene with protein product		CD110, TPOR, THPOR	1p34.2	4352	ENSG00000117400	OTTHUMG00000007429	471	CD molecules
+HGNC:9706	NECTIN1	nectin cell adhesion molecule 1	Approved	gene with protein product	HVEC, ED4, PVRL1	PRR, PRR1, PVRR1, SK-12, HIgR, CLPED1, CD111, OFC7	11q23.3	5818	ENSG00000110400	OTTHUMG00000166177	471	CD molecules
+HGNC:9707	NECTIN2	nectin cell adhesion molecule 2	Approved	gene with protein product	HVEB, PVRL2	PVRR2, PRR2, CD112	19q13.32	5819	ENSG00000130202	OTTHUMG00000180839	471	CD molecules
+HGNC:17664	NECTIN3	nectin cell adhesion molecule 3	Approved	gene with protein product	PVRL3	nectin-3, PPR3, PVRR3, DKFZP566B0846, CDw113, CD113	3q13.13	25945	ENSG00000177707	OTTHUMG00000159239	471	CD molecules
+HGNC:2439	CSF3R	colony stimulating factor 3 receptor	Approved	gene with protein product	CD114	GCSFR	1p34.3	1441	ENSG00000119535	OTTHUMG00000008010	471	CD molecules
+HGNC:2433	CSF1R	colony stimulating factor 1 receptor	Approved	gene with protein product	FMS	C-FMS, CSFR, CD115	5q32	1436	ENSG00000182578	OTTHUMG00000130050	471	CD molecules
+HGNC:2435	CSF2RA	colony stimulating factor 2 receptor alpha subunit	Approved	gene with protein product	CSF2R	CD116, alphaGMR	Xp22.32 and Yp11.3	1438	ENSG00000198223	OTTHUMG00000012533	471	CD molecules
+HGNC:6342	KIT	KIT proto-oncogene, receptor tyrosine kinase	Approved	gene with protein product	PBT	CD117, SCFR, C-Kit	4q12	3815	ENSG00000157404	OTTHUMG00000128713	471	CD molecules
+HGNC:6597	LIFR	LIF receptor subunit alpha	Approved	gene with protein product		CD118	5p13.1	3977	ENSG00000113594	OTTHUMG00000131138	471	CD molecules
+HGNC:5439	IFNGR1	interferon gamma receptor 1	Approved	gene with protein product	IFNGR	CD119	6q23.3	3459	ENSG00000027697	OTTHUMG00000015656	471	CD molecules
+HGNC:11916	TNFRSF1A	TNF receptor superfamily member 1A	Approved	gene with protein product	TNFR1	TNF-R, TNFAR, TNFR60, TNF-R-I, CD120a, TNF-R55	12p13.31	7132	ENSG00000067182	OTTHUMG00000168267	471	CD molecules
+HGNC:11917	TNFRSF1B	TNF receptor superfamily member 1B	Approved	gene with protein product	TNFR2	TNFBR, TNFR80, TNF-R75, TNF-R-II, p75, CD120b	1p36.22	7133	ENSG00000028137	OTTHUMG00000001829	471	CD molecules
+HGNC:5993	IL1R1	interleukin 1 receptor type 1	Approved	gene with protein product	IL1R, IL1RA	D2S1473, CD121A	2q11.2-q12.1	3554	ENSG00000115594	OTTHUMG00000130783	471	CD molecules
+HGNC:5994	IL1R2	interleukin 1 receptor type 2	Approved	gene with protein product	IL1RB	CD121b	2q11.2	7850	ENSG00000115590	OTTHUMG00000130695	471	CD molecules
+HGNC:6009	IL2RB	interleukin 2 receptor subunit beta	Approved	gene with protein product	IL15RB	CD122	22q12.3	3560	ENSG00000100385	OTTHUMG00000150534	471	CD molecules
+HGNC:6012	IL3RA	interleukin 3 receptor subunit alpha	Approved	gene with protein product		CD123	Xp22.3 and Yp13.3	3563	ENSG00000185291	OTTHUMG00000021059	471	CD molecules
+HGNC:6015	IL4R	interleukin 4 receptor	Approved	gene with protein product		CD124	16p12.1	3566	ENSG00000077238	OTTHUMG00000097015	471	CD molecules
+HGNC:6017	IL5RA	interleukin 5 receptor subunit alpha	Approved	gene with protein product	IL5R	CDw125, CD125	3p26.2	3568	ENSG00000091181	OTTHUMG00000090245	471	CD molecules
+HGNC:6019	IL6R	interleukin 6 receptor	Approved	gene with protein product		CD126	1q21.3	3570	ENSG00000160712	OTTHUMG00000036073	471	CD molecules
+HGNC:6024	IL7R	interleukin 7 receptor	Approved	gene with protein product		CD127, IL7RA	5p13.2	3575	ENSG00000168685	OTTHUMG00000090791	471	CD molecules
+HGNC:6030	IL9R	interleukin 9 receptor	Approved	gene with protein product		CD129	Xq28 and Yq12	3581	ENSG00000124334	OTTHUMG00000022720	471	CD molecules
+HGNC:6021	IL6ST	interleukin 6 signal transducer	Approved	gene with protein product		GP130, CD130	5q11.2	3572	ENSG00000134352	OTTHUMG00000097043	471	CD molecules
+HGNC:2436	CSF2RB	colony stimulating factor 2 receptor beta common subunit	Approved	gene with protein product	IL3RB	IL5RB, CD131, betaGMR	22q12.3	1439	ENSG00000100368	OTTHUMG00000150546	471	CD molecules
+HGNC:6010	IL2RG	interleukin 2 receptor subunit gamma	Approved	gene with protein product	SCIDX1, IMD4, CIDX	CD132	Xq13.1	3561	ENSG00000147168	OTTHUMG00000021787	471	CD molecules
+HGNC:9454	PROM1	prominin 1	Approved	gene with protein product	PROML1, MCDR2, STGD4	AC133, CD133, RP41, CORD12	4p15.32	8842	ENSG00000007062	OTTHUMG00000160180	471	CD molecules
+HGNC:11918	TNFRSF4	TNF receptor superfamily member 4	Approved	gene with protein product	TXGP1L	ACT35, OX40, CD134	1p36.33	7293	ENSG00000186827	OTTHUMG00000001415	471	CD molecules
+HGNC:3765	FLT3	fms related tyrosine kinase 3	Approved	gene with protein product		STK1, FLK2, CD135	13q12.2	2322	ENSG00000122025	OTTHUMG00000016646	471	CD molecules
+HGNC:7381	MST1R	macrophage stimulating 1 receptor	Approved	gene with protein product	RON, PTK8	CDw136, CD136	3p21.31	4486	ENSG00000164078	OTTHUMG00000156709	471	CD molecules
+HGNC:11924	TNFRSF9	TNF receptor superfamily member 9	Approved	gene with protein product	ILA	CD137, 4-1BB	1p36.23	3604	ENSG00000049249	OTTHUMG00000001223	471	CD molecules
+HGNC:10658	SDC1	syndecan 1	Approved	gene with protein product	SDC	CD138, syndecan, SYND1	2p24.1	6382	ENSG00000115884	OTTHUMG00000090751	471	CD molecules
+HGNC:8803	PDGFRA	platelet derived growth factor receptor alpha	Approved	gene with protein product		CD140a, PDGFR2, GAS9	4q12	5156	ENSG00000134853	OTTHUMG00000128699	471	CD molecules
+HGNC:8804	PDGFRB	platelet derived growth factor receptor beta	Approved	gene with protein product	PDGFR	JTK12, CD140b, PDGFR1	5q32	5159	ENSG00000113721	OTTHUMG00000130053	471	CD molecules
+HGNC:11784	THBD	thrombomodulin	Approved	gene with protein product		CD141	20p11.21	7056	ENSG00000178726	OTTHUMG00000032053	471	CD molecules
+HGNC:3541	F3	coagulation factor III, tissue factor	Approved	gene with protein product		CD142, TF	1p21.3	2152	ENSG00000117525	OTTHUMG00000010716	471	CD molecules
+HGNC:2707	ACE	angiotensin I converting enzyme	Approved	gene with protein product	DCP1	ACE1, CD143	17q23.3	1636	ENSG00000159640	OTTHUMG00000154927	471	CD molecules
+HGNC:1764	CDH5	cadherin 5	Approved	gene with protein product		7B4, CD144	16q21	1003	ENSG00000179776	OTTHUMG00000137495	471	CD molecules
+HGNC:6934	MCAM	melanoma cell adhesion molecule	Approved	gene with protein product		MUC18, CD146, MelCAM, METCAM, HEMCAM	11q23.3	4162	ENSG00000076706	OTTHUMG00000166197	471	CD molecules
+HGNC:1116	BSG	basigin (Ok blood group)	Approved	gene with protein product	OK	EMMPRIN, CD147, EMPRIN	19p13.3	682	ENSG00000172270	OTTHUMG00000177718	471	CD molecules
+HGNC:9673	PTPRJ	protein tyrosine phosphatase receptor type J	Approved	gene with protein product		DEP1, HPTPeta, CD148	11p11.2	5795	ENSG00000149177	OTTHUMG00000166573	471	CD molecules
+HGNC:10903	SLAMF1	signaling lymphocytic activation molecule family member 1	Approved	gene with protein product	SLAM	CD150	1q23.3	6504	ENSG00000117090	OTTHUMG00000024006	471	CD molecules
+HGNC:1630	CD151	CD151 molecule (Raph blood group)	Approved	gene with protein product		SFA-1, PETA-3, TSPAN24, RAPH	11p15.5	977	ENSG00000177697	OTTHUMG00000133311	471	CD molecules
+HGNC:11938	TNFSF8	TNF superfamily member 8	Approved	gene with protein product	CD30LG	CD153	9q32-q33.1	944	ENSG00000106952	OTTHUMG00000021025	471	CD molecules
+HGNC:11935	CD40LG	CD40 ligand	Approved	gene with protein product	HIGM1, IMD3, TNFSF5	CD40L, TRAP, gp39, hCD40L, CD154	Xq26.3	959	ENSG00000102245	OTTHUMG00000022512	471	CD molecules
+HGNC:9705	PVR	PVR cell adhesion molecule	Approved	gene with protein product	PVS	CD155, HVED, Necl-5, NECL5, Tage4	19q13.31	5817	ENSG00000073008	OTTHUMG00000151527	471	CD molecules
+HGNC:188	ADAM10	ADAM metallopeptidase domain 10	Approved	gene with protein product		kuz, MADM, HsT18717, CD156c	15q21.3	102	ENSG00000137845	OTTHUMG00000132633	471	CD molecules
+HGNC:215	ADAM8	ADAM metallopeptidase domain 8	Approved	gene with protein product		CD156, MS2, CD156a	10q26.3	101	ENSG00000151651	OTTHUMG00000019309	471	CD molecules
+HGNC:195	ADAM17	ADAM metallopeptidase domain 17	Approved	gene with protein product	TACE	cSVP, CD156B	2p25.1	6868	ENSG00000151694	OTTHUMG00000090425	471	CD molecules
+HGNC:1118	BST1	bone marrow stromal cell antigen 1	Approved	gene with protein product		CD157	4p15.32	683	ENSG00000109743	OTTHUMG00000097739	471	CD molecules
+HGNC:6329	KIR2DL1	killer cell immunoglobulin like receptor, two Ig domains and long cytoplasmic tail 1	Approved	gene with protein product		cl-42, nkat1, 47.11, p58.1, CD158A	19q13.42	3802	ENSG00000125498	OTTHUMG00000065885	471	CD molecules
+HGNC:6330	KIR2DL2	killer cell immunoglobulin like receptor, two Ig domains and long cytoplasmic tail 2	Approved	gene with protein product		cl-43, nkat6, CD158B1, CD158k	19q13.4 alternate reference locus	3803		OTTHUMG00000151579	471	CD molecules
+HGNC:6331	KIR2DL3	killer cell immunoglobulin like receptor, two Ig domains and long cytoplasmic tail 3	Approved	gene with protein product		cl-6, nkat2, nkat2a, nkat2b, p58, CD158B2	19q13.42	3804	ENSG00000243772	OTTHUMG00000065887	471	CD molecules
+HGNC:16343	KIR3DP1	killer cell immunoglobulin like receptor, three Ig domains pseudogene 1	Approved	pseudogene		KIRX, KIR48, KIR2DS6, KIR3DS2P, CD158C	19q13.42	548594	ENSG00000264257	OTTHUMG00000178663	471	CD molecules
+HGNC:6332	KIR2DL4	killer cell immunoglobulin like receptor, two Ig domains and long cytoplasmic tail 4	Approved	gene with protein product		103AS, 15.212, CD158D	19q13.42	3805	ENSG00000189013	OTTHUMG00000065880	471	CD molecules
+HGNC:6338	KIR3DL1	killer cell immunoglobulin like receptor, three Ig domains and long cytoplasmic tail 1	Approved	gene with protein product	KIR	cl-2, NKB1, cl-11, nkat3, NKB1B, AMB11, CD158e1/2, CD158E1, CD158e2	19q13.42	3811	ENSG00000167633	OTTHUMG00000065933	471	CD molecules
+HGNC:16345	KIR2DL5A	killer cell immunoglobulin like receptor, two Ig domains and long cytoplasmic tail 5A	Approved	gene with protein product		KIR2DL5.1, KIR2DL5, CD158F	19q13.4 alternate reference locus	57292	ENSG00000274143	OTTHUMG00000151665	471	CD molecules
+HGNC:6337	KIR2DS5	killer cell immunoglobulin like receptor, two Ig domains and short cytoplasmic tail 5	Approved	gene with protein product		nkat9, CD158G	19q13.4 alternate reference locus	3810			471	CD molecules
+HGNC:6333	KIR2DS1	killer cell immunoglobulin like receptor, two Ig domains and short cytoplasmic tail 1	Approved	gene with protein product		EB6ActI, EB6ActII, CD158H	19q13.4 alternate reference locus	3806	ENSG00000276387	OTTHUMG00000151075	471	CD molecules
+HGNC:6336	KIR2DS4	killer cell immunoglobulin like receptor, two Ig domains and short cytoplasmic tail 4	Approved	gene with protein product		cl-39, KKA3, nkat8, CD158i	19q13.42	3809	ENSG00000221957	OTTHUMG00000065932	471	CD molecules
+HGNC:6334	KIR2DS2	killer cell immunoglobulin like receptor, two Ig domains and short cytoplasmic tail 2	Approved	gene with protein product		cl-49, nkat5, 183ActI, CD158J	19q13.4 alternate reference locus	100132285		OTTHUMG00000151577	471	CD molecules
+HGNC:6339	KIR3DL2	killer cell immunoglobulin like receptor, three Ig domains and long cytoplasmic tail 2	Approved	gene with protein product		cl-5, nkat4, nkat4a, nkat4b, CD158K	19q13.42	3812	ENSG00000240403	OTTHUMG00000065935	471	CD molecules
+HGNC:16312	KIR3DL3	killer cell immunoglobulin like receptor, three Ig domains and long cytoplasmic tail 3	Approved	gene with protein product		KIRC1, KIR3DL7, KIR44, CD158z	19q13.42	115653	ENSG00000242019	OTTHUMG00000065884	471	CD molecules
+HGNC:6374	KLRC1	killer cell lectin like receptor C1	Approved	gene with protein product	NKG2	NKG2-A, NKG2-B, CD159a	12p13	3821	ENSG00000134545	OTTHUMG00000168584	471	CD molecules
+HGNC:6375	KLRC2	killer cell lectin like receptor C2	Approved	gene with protein product		NKG2-C, CD159c	12p13	3822	ENSG00000205809	OTTHUMG00000168532	471	CD molecules
+HGNC:17013	CD160	CD160 molecule	Approved	gene with protein product		BY55, NK1, NK28	1q21.1	11126	ENSG00000117281	OTTHUMG00000013749	471	CD molecules
+HGNC:6373	KLRB1	killer cell lectin like receptor B1	Approved	gene with protein product	NKR	CD161, NKR-P1, NKR-P1A, hNKR-P1A, CLEC5B	12p13.31	3820	ENSG00000111796	OTTHUMG00000168581	471	CD molecules
+HGNC:10722	SELPLG	selectin P ligand	Approved	gene with protein product		PSGL-1, CD162	12q24.11	6404	ENSG00000110876	OTTHUMG00000169411	471	CD molecules
+HGNC:1631	CD163	CD163 molecule	Approved	gene with protein product		M130, MM130, SCARI1	12p13.31	9332	ENSG00000177575	OTTHUMG00000168353	471	CD molecules
+HGNC:1632	CD164	CD164 molecule	Approved	gene with protein product		MUC-24, MGC-24, DFNA66	6q21	8763	ENSG00000135535	OTTHUMG00000015339	471	CD molecules
+HGNC:400	ALCAM	activated leukocyte cell adhesion molecule	Approved	gene with protein product		CD166, MEMD	3q13.11	214	ENSG00000170017	OTTHUMG00000159192	471	CD molecules
+HGNC:2730	DDR1	discoidin domain receptor tyrosine kinase 1	Approved	gene with protein product	NTRK4, PTK3A, NEP, CAK, EDDR1	RTK6, CD167	6p21.33	780	ENSG00000204580	OTTHUMG00000031236	471	CD molecules
+HGNC:5012	HMMR	hyaluronan mediated motility receptor	Approved	gene with protein product		RHAMM, CD168	5q34	3161	ENSG00000072571	OTTHUMG00000130381	471	CD molecules
+HGNC:11127	SIGLEC1	sialic acid binding Ig like lectin 1	Approved	gene with protein product	SN	SIGLEC-1, CD169, FLJ00051, FLJ00055, FLJ00073, FLJ32150, dJ1009E24.1, sialoadhesin	20p13	6614	ENSG00000088827	OTTHUMG00000031757	471	CD molecules
+HGNC:10874	SIGLEC5	sialic acid binding Ig like lectin 5	Approved	gene with protein product	CD33L2	OB-BP2, SIGLEC-5, CD170	19q13.41	8778	ENSG00000105501	OTTHUMG00000165510	471	CD molecules
+HGNC:6470	L1CAM	L1 cell adhesion molecule	Approved	gene with protein product	HSAS1, SPG1, HSAS, MASA, MIC5, S10	CD171	Xq28	3897	ENSG00000198910	OTTHUMG00000024221	471	CD molecules
+HGNC:9662	SIRPA	signal regulatory protein alpha	Approved	gene with protein product	PTPNS1	SHPS1, SIRP, MYD-1, BIT, P84, SHPS-1, SIRPalpha, CD172a, SIRPalpha2, MFR, SIRP-ALPHA-1	20p13	140885	ENSG00000198053	OTTHUMG00000031682	471	CD molecules
+HGNC:15928	SIRPB1	signal regulatory protein beta 1	Approved	gene with protein product		SIRP-BETA-1, CD172b	20p13	10326	ENSG00000101307	OTTHUMG00000031676	471	CD molecules
+HGNC:15757	SIRPG	signal regulatory protein gamma	Approved	gene with protein product	SIRPB2	bA77C3.1, SIRP-B2, SIRPgamma, CD172g	20p13	55423	ENSG00000089012	OTTHUMG00000031680	471	CD molecules
+HGNC:4014	FUT3	fucosyltransferase 3 (Lewis blood group)	Approved	gene with protein product	LE	CD174	19p13.3	2525	ENSG00000171124	OTTHUMG00000180614	471	CD molecules
+HGNC:30072	CD177	CD177 molecule	Approved	gene with protein product		PRV1, HNA2A, NB1	19q13.31	57126	ENSG00000204936	OTTHUMG00000185320	471	CD molecules
+HGNC:11936	FASLG	Fas ligand	Approved	gene with protein product	APT1LG1, TNFSF6	FasL, CD178	1q24.3	356	ENSG00000117560	OTTHUMG00000034841	471	CD molecules
+HGNC:12709	VPREB1	V-set pre-B cell surrogate light chain 1	Approved	gene with protein product		VpreB, CD179A	22q11.22	7441	ENSG00000169575	OTTHUMG00000151042	471	CD molecules
+HGNC:5870	IGLL1	immunoglobulin lambda like polypeptide 1	Approved	gene with protein product	IGLL	IGVPB, IGL5, 14.1, CD179B	22q11.23	3543	ENSG00000128322	OTTHUMG00000150673	471	CD molecules
+HGNC:6726	CD180	CD180 molecule	Approved	gene with protein product	LY64	RP105, Ly78	5q12.3	4064	ENSG00000134061	OTTHUMG00000131229	471	CD molecules
+HGNC:6026	CXCR1	C-X-C motif chemokine receptor 1	Approved	gene with protein product	CMKAR1, IL8RA	CKR-1, CDw128a, CD181	2q35	3577	ENSG00000163464	OTTHUMG00000133108	471	CD molecules
+HGNC:6027	CXCR2	C-X-C motif chemokine receptor 2	Approved	gene with protein product	IL8RB	CMKAR2, CD182	2q35	3579	ENSG00000180871	OTTHUMG00000133107	471	CD molecules
+HGNC:4540	CXCR3	C-X-C motif chemokine receptor 3	Approved	gene with protein product	GPR9	CKR-L2, CMKAR3, IP10-R, MigR, CD183	Xq13.1	2833	ENSG00000186810	OTTHUMG00000033326	471	CD molecules
+HGNC:2561	CXCR4	C-X-C motif chemokine receptor 4	Approved	gene with protein product		LESTR, NPY3R, HM89, NPYY3R, D2S201E, fusin, HSY3RR, NPYR, CD184	2q22.1	7852	ENSG00000121966	OTTHUMG00000153583	471	CD molecules
+HGNC:1060	CXCR5	C-X-C motif chemokine receptor 5	Approved	gene with protein product	BLR1	MDR15, CD185	11q23.3	643	ENSG00000160683	OTTHUMG00000166345	471	CD molecules
+HGNC:16647	CXCR6	C-X-C motif chemokine receptor 6	Approved	gene with protein product		TYMSTR, STRL33, BONZO, CD186	3p21.31	10663	ENSG00000172215	OTTHUMG00000133448	471	CD molecules
+HGNC:1602	CCR1	C-C motif chemokine receptor 1	Approved	gene with protein product	SCYAR1, CMKBR1	CKR-1, MIP1aR, CD191	3p21.31	1230	ENSG00000163823	OTTHUMG00000133451	471	CD molecules
+HGNC:1603	CCR2	C-C motif chemokine receptor 2	Approved	gene with protein product	CMKBR2	CC-CKR-2, CKR2, MCP-1-R, CD192, FLJ78302	3p21.31	729230	ENSG00000121807	OTTHUMG00000156466	471	CD molecules
+HGNC:1604	CCR3	C-C motif chemokine receptor 3	Approved	gene with protein product	CMKBR3	CC-CKR-3, CKR3, CD193	3p21.31	1232	ENSG00000183625	OTTHUMG00000133484	471	CD molecules
+HGNC:1605	CCR4	C-C motif chemokine receptor 4	Approved	gene with protein product		CC-CKR-4, CMKBR4, CKR4, k5-5, ChemR13, CD194	3p22.3	1233	ENSG00000183813	OTTHUMG00000130752	471	CD molecules
+HGNC:1606	CCR5	C-C motif chemokine receptor 5 (gene/pseudogene)	Approved	gene with protein product	CMKBR5	CKR-5, CC-CKR-5, CKR5, CD195, IDDM22	3p21.31	1234	ENSG00000160791	OTTHUMG00000133481	471	CD molecules
+HGNC:1607	CCR6	C-C motif chemokine receptor 6	Approved	gene with protein product	STRL22	CKR-L3, GPR-CY4, CMKBR6, GPR29, DRY-6, DCR2, BN-1, CD196	6q27	1235	ENSG00000112486	OTTHUMG00000016015	471	CD molecules
+HGNC:1608	CCR7	C-C motif chemokine receptor 7	Approved	gene with protein product	CMKBR7, EBI1	BLR2, CDw197, CD197	17q21.2	1236	ENSG00000126353	OTTHUMG00000133375	471	CD molecules
+HGNC:1609	CCR8	C-C motif chemokine receptor 8	Approved	gene with protein product	CMKBRL2, CMKBR8	CY6, TER1, CKR-L1, GPR-CY6, CDw198	3p22.1	1237	ENSG00000179934	OTTHUMG00000131290	471	CD molecules
+HGNC:1610	CCR9	C-C motif chemokine receptor 9	Approved	gene with protein product	GPR28	GPR-9-6, CDw199	3p21.31	10803	ENSG00000173585	OTTHUMG00000133450	471	CD molecules
+HGNC:7203	CD200	CD200 molecule	Approved	gene with protein product	MOX1, MOX2	MRC, OX-2	3q13.2	4345	ENSG00000091972	OTTHUMG00000159248	471	CD molecules
+HGNC:9452	PROCR	protein C receptor	Approved	gene with protein product		EPCR, CCD41, CD201	20q11.22	10544	ENSG00000101000	OTTHUMG00000032323	471	CD molecules
+HGNC:11724	TEK	TEK receptor tyrosine kinase	Approved	gene with protein product	VMCM	TIE2, TIE-2, VMCM1, CD202b	9p21.2	7010	ENSG00000120156	OTTHUMG00000019712	471	CD molecules
+HGNC:3358	ENPP3	ectonucleotide pyrophosphatase/phosphodiesterase 3	Approved	gene with protein product	PDNP3	PD-IBETA, gp130RB13-6, B10, CD203c	6q23.2	5169	ENSG00000154269	OTTHUMG00000016292	471	CD molecules
+HGNC:7376	MSR1	macrophage scavenger receptor 1	Approved	gene with protein product		SCARA1, CD204, SR-AI, SR-AII, SR-AIII, SR-A	8p22	4481	ENSG00000038945	OTTHUMG00000094809	471	CD molecules
+HGNC:6729	LY75	lymphocyte antigen 75	Approved	gene with protein product		DEC-205, CLEC13B, CD205	2q24.2	4065	ENSG00000054219	OTTHUMG00000132025	471	CD molecules
+HGNC:7228	MRC1	mannose receptor C-type 1	Approved	gene with protein product	MRC1L1	CLEC13D, CD206, bA541I19.1, CLEC13DL	10p12.33	4360	ENSG00000260314	OTTHUMG00000174646	471	CD molecules
+HGNC:17935	CD207	CD207 molecule	Approved	gene with protein product		Langerin, CLEC4K	2p13.3	50489	ENSG00000116031	OTTHUMG00000153176	471	CD molecules
+HGNC:14582	LAMP3	lysosomal associated membrane protein 3	Approved	gene with protein product		LAMP, TSC403, DC-LAMP, DCLAMP, CD208	3q27.1	27074	ENSG00000078081	OTTHUMG00000158387	471	CD molecules
+HGNC:1641	CD209	CD209 molecule	Approved	gene with protein product		DC-SIGN, CDSIGN, DC-SIGN1, CLEC4L	19p13.2	30835	ENSG00000090659	OTTHUMG00000182530	471	CD molecules
+HGNC:5964	IL10RA	interleukin 10 receptor subunit alpha	Approved	gene with protein product	IL10R	HIL-10R, CDW210A, CD210a, CD210	11q23.3	3587	ENSG00000110324	OTTHUMG00000166523	471	CD molecules
+HGNC:5965	IL10RB	interleukin 10 receptor subunit beta	Approved	gene with protein product	CRFB4, D21S58, D21S66	CRF2-4, CDW210B, IL-10R2	21q22.11	3588	ENSG00000243646	OTTHUMG00000065128	471	CD molecules
+HGNC:5971	IL12RB1	interleukin 12 receptor subunit beta 1	Approved	gene with protein product	IL12RB	CD212	19p13.11	3594	ENSG00000096996	OTTHUMG00000183417	471	CD molecules
+HGNC:5974	IL13RA1	interleukin 13 receptor subunit alpha 1	Approved	gene with protein product		IL-13Ra, NR4, CD213a1	Xq24	3597	ENSG00000131724	OTTHUMG00000022258	471	CD molecules
+HGNC:5975	IL13RA2	interleukin 13 receptor subunit alpha 2	Approved	gene with protein product		IL-13R, IL13BP, CD213a2, CT19	Xq23	3598	ENSG00000123496	OTTHUMG00000022229	471	CD molecules
+HGNC:5978	IL15RA	interleukin 15 receptor subunit alpha	Approved	gene with protein product		CD215, IL-15RA	10p15.1	3601	ENSG00000134470	OTTHUMG00000017612	471	CD molecules
+HGNC:5985	IL17RA	interleukin 17 receptor A	Approved	gene with protein product	IL17R	hIL-17R, IL-17RA, CDw217, CD217	22q11.1	23765	ENSG00000177663	OTTHUMG00000150026	471	CD molecules
+HGNC:5988	IL18R1	interleukin 18 receptor 1	Approved	gene with protein product		IL1RRP, IL-1Rrp, CD218a	2q12.1	8809	ENSG00000115604	OTTHUMG00000130780	471	CD molecules
+HGNC:5989	IL18RAP	interleukin 18 receptor accessory protein	Approved	gene with protein product		AcPL, CD218b	2q12.1	8807	ENSG00000115607	OTTHUMG00000130777	471	CD molecules
+HGNC:6091	INSR	insulin receptor	Approved	gene with protein product		CD220	19p13.2	3643	ENSG00000171105	OTTHUMG00000181992	471	CD molecules
+HGNC:5465	IGF1R	insulin like growth factor 1 receptor	Approved	gene with protein product		JTK13, CD221, IGFIR, MGC18216, IGFR	15q26.3	3480	ENSG00000140443	OTTHUMG00000149851	471	CD molecules
+HGNC:5467	IGF2R	insulin like growth factor 2 receptor	Approved	gene with protein product		CD222, MPRI, MPR1, CIMPR, M6P-R, CI-M6PR, CI-MPR, MPR300	6q25.3	3482	ENSG00000197081	OTTHUMG00000015945	471	CD molecules
+HGNC:6476	LAG3	lymphocyte activating 3	Approved	gene with protein product		CD223	12p13.31	3902	ENSG00000089692	OTTHUMG00000169197	471	CD molecules
+HGNC:4250	GGT1	gamma-glutamyltransferase 1	Approved	gene with protein product	GGT	D22S672, D22S732, CD224	22q11.23	2678	ENSG00000100031	OTTHUMG00000030859	471	CD molecules
+HGNC:5412	IFITM1	interferon induced transmembrane protein 1	Approved	gene with protein product	IFI17	9-27, CD225, DSPA2a	11p15.5	8519	ENSG00000185885	OTTHUMG00000165359	471	CD molecules
+HGNC:16961	CD226	CD226 molecule	Approved	gene with protein product		DNAM-1, DNAM1, PTA1, TLiSA1	18q22.2	10666	ENSG00000150637	OTTHUMG00000132809	471	CD molecules
+HGNC:7508	MUC1	mucin 1, cell surface associated	Approved	gene with protein product	PUM, MCKD1	CD227, PEM, ADMCKD, ADMCKD1, MCKD, MCD	1q22	4582	ENSG00000185499	OTTHUMG00000035681	471	CD molecules
+HGNC:7037	MELTF	melanotransferrin	Approved	gene with protein product	MFI2	CD228, FLJ38863, MAP97, MGC4856, MTF1, MTf	3q29	4241	ENSG00000163975	OTTHUMG00000155518	471	CD molecules
+HGNC:6730	LY9	lymphocyte antigen 9	Approved	gene with protein product		CD229, mLY9, SLAMF3, hly9	1q23.3	4063	ENSG00000122224	OTTHUMG00000024007	471	CD molecules
+HGNC:9449	PRNP	prion protein	Approved	gene with protein product	PRIP, GSS, CJD	CD230, PRP, AltPrP	20p13	5621	ENSG00000171867	OTTHUMG00000031786	471	CD molecules
+HGNC:11854	TSPAN7	tetraspanin 7	Approved	gene with protein product	MXS1, TM4SF2, MRX58	DXS1692E, TALLA-1, A15, CD231	Xp11.4	7102	ENSG00000156298	OTTHUMG00000024090	471	CD molecules
+HGNC:9106	PLXNC1	plexin C1	Approved	gene with protein product		VESPR, CD232	12q22	10154	ENSG00000136040	OTTHUMG00000170235	471	CD molecules
+HGNC:11027	SLC4A1	solute carrier family 4 member 1 (Diego blood group)	Approved	gene with protein product	EPB3, AE1, DI, WD	RTA1A, CD233, FR, SW, WR	17q21.31	6521	ENSG00000004939	OTTHUMG00000156843	471	CD molecules
+HGNC:4035	ACKR1	atypical chemokine receptor 1 (Duffy blood group)	Approved	gene with protein product	FY, DARC	CCBP1, GPD, Dfy, CD234	1q23.2	2532	ENSG00000213088	OTTHUMG00000037182	471	CD molecules
+HGNC:4702	GYPA	glycophorin A (MNS blood group)	Approved	gene with protein product	MNS	GPA, MN, CD235a	4q31.21	2993	ENSG00000170180	OTTHUMG00000161403	471	CD molecules
+HGNC:4703	GYPB	glycophorin B (MNS blood group)	Approved	gene with protein product	MNS	GPB, SS, CD235b	4q31.21	2994	ENSG00000250361	OTTHUMG00000161404	471	CD molecules
+HGNC:4704	GYPC	glycophorin C (Gerbich blood group)	Approved	gene with protein product		GPC, GYPD, Ge, CD236, CD236R	2q14.3	2995	ENSG00000136732	OTTHUMG00000131464	471	CD molecules
+HGNC:6308	KEL	Kell metallo-endopeptidase (Kell blood group)	Approved	gene with protein product		ECE3, CD238	7q34	3792	ENSG00000197993	OTTHUMG00000157159	471	CD molecules
+HGNC:6722	BCAM	basal cell adhesion molecule (Lutheran blood group)	Approved	gene with protein product	LU	CD239	19q13.32	4059	ENSG00000187244	OTTHUMG00000180838	471	CD molecules
+HGNC:10008	RHCE	Rh blood group CcEe antigens	Approved	gene with protein product	RH	CD240CE	1p36.11	6006	ENSG00000188672	OTTHUMG00000007650	471	CD molecules
+HGNC:10009	RHD	Rh blood group D antigen	Approved	gene with protein product	RH	Rh30a, Rh4, RhPI, RhII, DIIIc, CD240D	1p36.11	6007	ENSG00000187010	OTTHUMG00000003476	471	CD molecules
+HGNC:10006	RHAG	Rh associated glycoprotein	Approved	gene with protein product		RH50A, CD241, SLC42A1	6p12.3	6005	ENSG00000112077	OTTHUMG00000016377	471	CD molecules
+HGNC:5347	ICAM4	intercellular adhesion molecule 4 (Landsteiner-Wiener blood group)	Approved	gene with protein product	LW	CD242	19p13.2	3386	ENSG00000105371	OTTHUMG00000180405	471	CD molecules
+HGNC:40	ABCB1	ATP binding cassette subfamily B member 1	Approved	gene with protein product	PGY1, MDR1, CLCS	P-gp, CD243, GP170, ABC20	7q21.12	5243	ENSG00000085563	OTTHUMG00000023393	471	CD molecules
+HGNC:18171	CD244	CD244 molecule	Approved	gene with protein product		2B4, NAIL, NKR2B4, Nmrk, SLAMF4	1q23.3	51744	ENSG00000122223	OTTHUMG00000028606	471	CD molecules
+HGNC:427	ALK	ALK receptor tyrosine kinase	Approved	gene with protein product		CD246	2p23.2-p23.1	238	ENSG00000171094	OTTHUMG00000152034	471	CD molecules
+HGNC:1677	CD247	CD247 molecule	Approved	gene with protein product	CD3Z	CD3H, CD3Q	1q24.2	919	ENSG00000198821	OTTHUMG00000034593	471	CD molecules
+HGNC:18219	CD248	CD248 molecule	Approved	gene with protein product	CD164L1	TEM1	11q13.2	57124	ENSG00000174807	OTTHUMG00000167073	471	CD molecules
+HGNC:3355	ENPEP	glutamyl aminopeptidase	Approved	gene with protein product		gp160, CD249	4q25	2028	ENSG00000138792	OTTHUMG00000132546	471	CD molecules
+HGNC:11934	TNFSF4	TNF superfamily member 4	Approved	gene with protein product	TXGP1	OX-40L, gp34, CD252	1q25.1	7292	ENSG00000117586	OTTHUMG00000034838	471	CD molecules
+HGNC:11925	TNFSF10	TNF superfamily member 10	Approved	gene with protein product		TRAIL, Apo-2L, TL2, CD253	3q26	8743	ENSG00000121858	OTTHUMG00000156917	471	CD molecules
+HGNC:11926	TNFSF11	TNF superfamily member 11	Approved	gene with protein product		TRANCE, RANKL, OPGL, ODF, CD254	13q14	8600	ENSG00000120659	OTTHUMG00000016807	471	CD molecules
+HGNC:11928	TNFSF13	TNF superfamily member 13	Approved	gene with protein product		APRIL, CD256	17p13.1	8741	ENSG00000161955	OTTHUMG00000108145	471	CD molecules
+HGNC:11929	TNFSF13B	TNF superfamily member 13b	Approved	gene with protein product	TNFSF20	BAFF, THANK, BLYS, TALL-1, TALL1, CD257	13q33.3	10673	ENSG00000102524	OTTHUMG00000017329	471	CD molecules
+HGNC:11930	TNFSF14	TNF superfamily member 14	Approved	gene with protein product		LIGHT, LTg, HVEM-L, CD258	19p13.3	8740	ENSG00000125735	OTTHUMG00000181835	471	CD molecules
+HGNC:11904	TNFRSF10A	TNF receptor superfamily member 10a	Approved	gene with protein product		DR4, Apo2, TRAILR-1, CD261, TRAILR1	8p21.3	8797	ENSG00000104689	OTTHUMG00000097843	471	CD molecules
+HGNC:11905	TNFRSF10B	TNF receptor superfamily member 10b	Approved	gene with protein product		DR5, KILLER, TRICK2A, TRAIL-R2, TRICKB, CD262, TRAILR2	8p21.3	8795	ENSG00000120889	OTTHUMG00000097826	471	CD molecules
+HGNC:11906	TNFRSF10C	TNF receptor superfamily member 10c	Approved	gene with protein product		DcR1, TRAILR3, LIT, TRID, CD263	8p21.3	8794	ENSG00000173535	OTTHUMG00000097844	471	CD molecules
+HGNC:11907	TNFRSF10D	TNF receptor superfamily member 10d	Approved	gene with protein product		DcR2, TRUNDD, TRAILR4, CD264	8p21.3	8793	ENSG00000173530	OTTHUMG00000097845	471	CD molecules
+HGNC:11908	TNFRSF11A	TNF receptor superfamily member 11a	Approved	gene with protein product	PDB2, LOH18CR1	RANK, CD265, FEO	18q21.33	8792	ENSG00000141655	OTTHUMG00000132779	471	CD molecules
+HGNC:18152	TNFRSF12A	TNF receptor superfamily member 12A	Approved	gene with protein product		FN14, TweakR, CD266	16p13.3	51330	ENSG00000006327	OTTHUMG00000129001	471	CD molecules
+HGNC:18153	TNFRSF13B	TNF receptor superfamily member 13B	Approved	gene with protein product		TACI, CD267, IGAD2	17p11.2	23495	ENSG00000240505	OTTHUMG00000059262	471	CD molecules
+HGNC:17755	TNFRSF13C	TNF receptor superfamily member 13C	Approved	gene with protein product		BAFFR, CD268	22q13.2	115650	ENSG00000159958	OTTHUMG00000151271	471	CD molecules
+HGNC:11913	TNFRSF17	TNF receptor superfamily member 17	Approved	gene with protein product	BCMA	BCM, CD269, TNFRSF13A	16p13.13	608	ENSG00000048462	OTTHUMG00000129826	471	CD molecules
+HGNC:11912	TNFRSF14	TNF receptor superfamily member 14	Approved	gene with protein product		HVEM, ATAR, TR2, LIGHTR, HVEA, CD270	1p36.32	8764	ENSG00000157873	OTTHUMG00000000792	471	CD molecules
+HGNC:7809	NGFR	nerve growth factor receptor	Approved	gene with protein product		TNFRSF16, CD271, p75NTR	17q21.33	4804	ENSG00000064300	OTTHUMG00000161495	471	CD molecules
+HGNC:21087	BTLA	B and T lymphocyte associated	Approved	gene with protein product		BTLA1, CD272	3q13.2	151888	ENSG00000186265	OTTHUMG00000159255	471	CD molecules
+HGNC:18731	PDCD1LG2	programmed cell death 1 ligand 2	Approved	gene with protein product		PD-L2, Btdc, PDL2, bA574F11.2, CD273, B7-DC	9p24.1	80380	ENSG00000197646	OTTHUMG00000019504	471	CD molecules
+HGNC:17635	CD274	CD274 molecule	Approved	gene with protein product	PDCD1LG1	B7-H, B7H1, PD-L1, PDL1, B7-H1	9p24.1	29126	ENSG00000120217	OTTHUMG00000019503	471	CD molecules
+HGNC:17087	ICOSLG	inducible T cell costimulator ligand	Approved	gene with protein product	ICOSL	KIAA0653, GL50, B7-H2, B7RP-1, B7H2, B7RP1, ICOS-L, CD275, B7h	21q22.3	23308	ENSG00000160223	OTTHUMG00000086920	471	CD molecules
+HGNC:19137	CD276	CD276 molecule	Approved	gene with protein product		B7-H3, B7H3, B7RP-2	15q24.1	80381	ENSG00000103855	OTTHUMG00000137585	471	CD molecules
+HGNC:1138	BTN3A1	butyrophilin subfamily 3 member A1	Approved	gene with protein product		BT3.1, BTF5, CD277, BTN3.1	6p22.2	11119	ENSG00000026950	OTTHUMG00000014449	471	CD molecules
+HGNC:5351	ICOS	inducible T cell costimulator	Approved	gene with protein product		AILIM, CD278	2q33.2	29851	ENSG00000163600	OTTHUMG00000132880	471	CD molecules
+HGNC:8760	PDCD1	programmed cell death 1	Approved	gene with protein product	SLEB2	CD279, PD1, hSLE1, PD-1	2q37.3	5133	ENSG00000188389	OTTHUMG00000151342	471	CD molecules
+HGNC:16875	MRC2	mannose receptor C type 2	Approved	gene with protein product		KIAA0709, ENDO180, CLEC13E, CD280	17q23.2	9902	ENSG00000011028	OTTHUMG00000179178	471	CD molecules
+HGNC:11847	TLR1	toll like receptor 1	Approved	gene with protein product		rsc786, KIAA0012, CD281	4p14	7096	ENSG00000174125	OTTHUMG00000160413	471	CD molecules
+HGNC:11848	TLR2	toll like receptor 2	Approved	gene with protein product		TIL4, CD282	4q31.3	7097	ENSG00000137462	OTTHUMG00000161525	471	CD molecules
+HGNC:11849	TLR3	toll like receptor 3	Approved	gene with protein product		CD283	4q35.1	7098	ENSG00000164342	OTTHUMG00000160345	471	CD molecules
+HGNC:11850	TLR4	toll like receptor 4	Approved	gene with protein product		hToll, CD284, TLR-4, ARMD10	9q33.1	7099	ENSG00000136869	OTTHUMG00000021046	471	CD molecules
+HGNC:16711	TLR6	toll like receptor 6	Approved	gene with protein product		CD286	4p14	10333	ENSG00000174130	OTTHUMG00000128579	471	CD molecules
+HGNC:15632	TLR8	toll like receptor 8	Approved	gene with protein product		CD288	Xp22.2	51311	ENSG00000101916	OTTHUMG00000021145	471	CD molecules
+HGNC:15633	TLR9	toll like receptor 9	Approved	gene with protein product		CD289	3p21.2	54106	ENSG00000239732	OTTHUMG00000158106	471	CD molecules
+HGNC:15634	TLR10	toll like receptor 10	Approved	gene with protein product		CD290	4p14	81793	ENSG00000174123	OTTHUMG00000128578	471	CD molecules
+HGNC:1076	BMPR1A	bone morphogenetic protein receptor type 1A	Approved	gene with protein product	ACVRLK3	ALK3, CD292	10q23.2	657	ENSG00000107779	OTTHUMG00000018657	471	CD molecules
+HGNC:1077	BMPR1B	bone morphogenetic protein receptor type 1B	Approved	gene with protein product		ALK6, CDw293	4q22.3	658	ENSG00000138696	OTTHUMG00000130991	471	CD molecules
+HGNC:4502	PTGDR2	prostaglandin D2 receptor 2	Approved	gene with protein product	GPR44	CRTH2, CD294, DP2	11q12.2	11251	ENSG00000183134	OTTHUMG00000167796	471	CD molecules
+HGNC:6554	LEPR	leptin receptor	Approved	gene with protein product		OBR, CD295	1p31.3	3953	ENSG00000116678	OTTHUMG00000009115	471	CD molecules
+HGNC:723	ART1	ADP-ribosyltransferase 1	Approved	gene with protein product		ART2, CD296	11p15.4	417	ENSG00000129744	OTTHUMG00000011845	471	CD molecules
+HGNC:726	ART4	ADP-ribosyltransferase 4 (Dombrock blood group)	Approved	gene with protein product	DO	DOK1, CD297	12p12.3	420	ENSG00000111339	OTTHUMG00000168738	471	CD molecules
+HGNC:806	ATP1B3	ATPase Na+/K+ transporting subunit beta 3	Approved	gene with protein product		FLJ29027, CD298	3q23	483	ENSG00000069849	OTTHUMG00000159081	471	CD molecules
+HGNC:13523	CLEC4M	C-type lectin domain family 4 member M	Approved	gene with protein product	CD209L, CD299	HP10347, DC-SIGNR, LSIGN, DCSIGNR, DC-SIGN2	19p13.2	10332	ENSG00000104938	OTTHUMG00000182432	471	CD molecules
+HGNC:19319	CD300A	CD300a molecule	Approved	gene with protein product		Irp60, CMRF35H, CMRF-35-H9, IRC1, IRC2, IGSF12	17q25.1	11314	ENSG00000167851	OTTHUMG00000067612	471	CD molecules
+HGNC:19320	CD300C	CD300c molecule	Approved	gene with protein product		CMRF35, LIR, CMRF-35A, CMRF35A, IGSF16	17q25.1	10871	ENSG00000167850	OTTHUMG00000067608	471	CD molecules
+HGNC:28874	CD300E	CD300e molecule	Approved	gene with protein product	CD300LE	IREM2, CLM2	17q25.1	342510	ENSG00000186407	OTTHUMG00000067605	471	CD molecules
+HGNC:16916	CLEC10A	C-type lectin domain containing 10A	Approved	gene with protein product	CLECSF13, CLECSF14	HML2, HML, CD301	17p13.1	10462	ENSG00000132514	OTTHUMG00000177939	471	CD molecules
+HGNC:30843	CD302	CD302 molecule	Approved	gene with protein product		DCL-1, KIAA0022, BIMLEC, CLEC13A	2q24.2	9936	ENSG00000241399	OTTHUMG00000154080	471	CD molecules
+HGNC:13258	CLEC4C	C-type lectin domain family 4 member C	Approved	gene with protein product	CLECSF11, CLECSF7	HECL, DLEC, BDCA2, CD303	12p13.31	170482	ENSG00000198178	OTTHUMG00000168441	471	CD molecules
+HGNC:8004	NRP1	neuropilin 1	Approved	gene with protein product		NRP, VEGF165R, CD304	10p11.22	8829	ENSG00000099250	OTTHUMG00000019343	471	CD molecules
+HGNC:6477	LAIR1	leukocyte associated immunoglobulin like receptor 1	Approved	gene with protein product		CD305	19q13.42	3903	ENSG00000167613	OTTHUMG00000065545	471	CD molecules
+HGNC:6478	LAIR2	leukocyte associated immunoglobulin like receptor 2	Approved	gene with protein product		CD306	19q13.42	3904	ENSG00000167618	OTTHUMG00000065697	471	CD molecules
+HGNC:18509	FCRL1	Fc receptor like 1	Approved	gene with protein product		FCRH1, IRTA5, IFGP1, CD307a	1q23.1	115350	ENSG00000163534	OTTHUMG00000019398	471	CD molecules
+HGNC:14875	FCRL2	Fc receptor like 2	Approved	gene with protein product	SPAP1	FCRH2, IRTA4, CD307b	1q23.1	79368	ENSG00000132704	OTTHUMG00000019399	471	CD molecules
+HGNC:18506	FCRL3	Fc receptor like 3	Approved	gene with protein product		FCRH3, IRTA3, IFGP3, SPAP2a, SPAP2, SPAP2b, SPAP2c, SPAP2d, SPAP2e, CD307c	1q23.1	115352	ENSG00000160856	OTTHUMG00000019400	471	CD molecules
+HGNC:18507	FCRL4	Fc receptor like 4	Approved	gene with protein product		FCRH4, IRTA1, IGFP2, CD307d	1q23.1	83417	ENSG00000163518	OTTHUMG00000035488	471	CD molecules
+HGNC:18508	FCRL5	Fc receptor like 5	Approved	gene with protein product		FCRH5, IRTA2, BXMAS1, CD307e	1q23.1	83416	ENSG00000143297	OTTHUMG00000017481	471	CD molecules
+HGNC:6307	KDR	kinase insert domain receptor	Approved	gene with protein product		FLK1, VEGFR, VEGFR2, CD309	4q12	3791	ENSG00000128052	OTTHUMG00000128734	471	CD molecules
+HGNC:3337	ADGRE2	adhesion G protein-coupled receptor E2	Approved	gene with protein product	EMR2	CD312	19p13.12	30817	ENSG00000127507	OTTHUMG00000183408	471	CD molecules
+HGNC:18788	KLRK1	killer cell lectin like receptor K1	Approved	gene with protein product	D12S2489E	NKG2D, KLR, NKG2-D, CD314	12p13.2	22914	ENSG00000213809	OTTHUMG00000168574	471	CD molecules
+HGNC:9601	PTGFRN	prostaglandin F2 receptor inhibitor	Approved	gene with protein product		FPRP, EWI-F, CD9P-1, FLJ11001, KIAA1436, SMAP-6, CD315	1p13.1	5738	ENSG00000134247	OTTHUMG00000012028	471	CD molecules
+HGNC:17813	IGSF8	immunoglobulin superfamily member 8	Approved	gene with protein product		CD81P3, EWI2, PGRL, CD316	1q23.2	93185	ENSG00000162729	OTTHUMG00000024075	471	CD molecules
+HGNC:1119	BST2	bone marrow stromal cell antigen 2	Approved	gene with protein product		CD317, tetherin	19p13.11	684	ENSG00000130303	OTTHUMG00000191770	471	CD molecules
+HGNC:24357	CDCP1	CUB domain containing protein 1	Approved	gene with protein product		CD318, SIMA135	3p21.31	64866	ENSG00000163814	OTTHUMG00000133090	471	CD molecules
+HGNC:21394	SLAMF7	SLAM family member 7	Approved	gene with protein product		CRACC, 19A, CS1, CD319	1q23.3	57823	ENSG00000026751	OTTHUMG00000024008	471	CD molecules
+HGNC:16692	CD320	CD320 molecule	Approved	gene with protein product		8D6, 8D6A	19p13.2	51293	ENSG00000167775	OTTHUMG00000182457	471	CD molecules
+HGNC:14685	F11R	F11 receptor	Approved	gene with protein product	JAM1	PAM-1, JCAM, JAM-1, JAM-A, JAMA, CD321	1q23.3	50848	ENSG00000158769	OTTHUMG00000028602	471	CD molecules
+HGNC:14686	JAM2	junctional adhesion molecule 2	Approved	gene with protein product	C21orf43	VE-JAM, JAM-B, JAMB, CD322	21q21.3	58494	ENSG00000154721	OTTHUMG00000078441	471	CD molecules
+HGNC:1748	CDH1	cadherin 1	Approved	gene with protein product	UVO	uvomorulin, CD324	16q22.1	999	ENSG00000039068	OTTHUMG00000137561	471	CD molecules
+HGNC:1759	CDH2	cadherin 2	Approved	gene with protein product	NCAD	CDHN, CD325	18q12.1	1000	ENSG00000170558	OTTHUMG00000059940	471	CD molecules
+HGNC:11529	EPCAM	epithelial cell adhesion molecule	Approved	gene with protein product	M4S1, MIC18, TACSTD1	Ly74, TROP1, GA733-2, EGP34, EGP40, EGP-2, KSA, CD326, Ep-CAM, HEA125, KS1/4, MK-1, MH99, MOC31, 323/A3, 17-1A, TACST-1, CO-17A, ESA	2p21	4072	ENSG00000119888	OTTHUMG00000128853	471	CD molecules
+HGNC:10875	SIGLEC6	sialic acid binding Ig like lectin 6	Approved	gene with protein product	CD33L, CD33L1	OB-BP1, SIGLEC-6, CD327	19q13.41	946	ENSG00000105492	OTTHUMG00000133571	471	CD molecules
+HGNC:10876	SIGLEC7	sialic acid binding Ig like lectin 7	Approved	gene with protein product	SIGLEC19P, SIGLECP2	SIGLEC-7, p75/AIRM1, QA79, CD328	19q13.41	27036	ENSG00000168995	OTTHUMG00000182895	471	CD molecules
+HGNC:10878	SIGLEC9	sialic acid binding Ig like lectin 9	Approved	gene with protein product		CD329	19q13.3-q13.4	27180	ENSG00000129450	OTTHUMG00000182894	471	CD molecules
+HGNC:3688	FGFR1	fibroblast growth factor receptor 1	Approved	gene with protein product	FLT2, KAL2	H2, H3, H4, H5, CEK, FLG, BFGFR, N-SAM, CD331	8p11.23	2260	ENSG00000077782	OTTHUMG00000147366	471	CD molecules
+HGNC:3689	FGFR2	fibroblast growth factor receptor 2	Approved	gene with protein product	KGFR, BEK, CFD1, JWS	CEK3, TK14, TK25, ECT1, K-SAM, CD332	10q26.13	2263	ENSG00000066468	OTTHUMG00000019175	471	CD molecules
+HGNC:3690	FGFR3	fibroblast growth factor receptor 3	Approved	gene with protein product	ACH	CEK2, JTK4, CD333	4p16.3	2261	ENSG00000068078	OTTHUMG00000121148	471	CD molecules
+HGNC:3691	FGFR4	fibroblast growth factor receptor 4	Approved	gene with protein product		JTK2, CD334	5q35.2	2264	ENSG00000160867	OTTHUMG00000151523	471	CD molecules
+HGNC:6731	NCR1	natural cytotoxicity triggering receptor 1	Approved	gene with protein product	LY94	NK-p46, NKP46, CD335	19q13.42	9437	ENSG00000189430	OTTHUMG00000183212	471	CD molecules
+HGNC:6732	NCR2	natural cytotoxicity triggering receptor 2	Approved	gene with protein product	LY95	NK-p44, CD336	6p21.1	9436	ENSG00000096264	OTTHUMG00000014678	471	CD molecules
+HGNC:19077	NCR3	natural cytotoxicity triggering receptor 3	Approved	gene with protein product	LY117	1C7, NKp30, CD337	6p21.33	259197	ENSG00000204475	OTTHUMG00000031123	471	CD molecules
+HGNC:74	ABCG2	ATP binding cassette subfamily G member 2 (Junior blood group)	Approved	gene with protein product		EST157481, MXR, BCRP, ABCP, CD338	4q22.1	9429	ENSG00000118777	OTTHUMG00000130601	471	CD molecules
+HGNC:6188	JAG1	jagged canonical Notch ligand 1	Approved	gene with protein product	AGS, JAGL1	AHD, AWS, HJ1, CD339	20p12.2	182	ENSG00000101384	OTTHUMG00000031872	471	CD molecules
+HGNC:3430	ERBB2	erb-b2 receptor tyrosine kinase 2	Approved	gene with protein product	NGL	NEU, HER-2, CD340, HER2	17q12	2064	ENSG00000141736	OTTHUMG00000179300	471	CD molecules
+HGNC:4042	FZD4	frizzled class receptor 4	Approved	gene with protein product	EVR1	CD344	11q14.2	8322	ENSG00000174804	OTTHUMG00000167231	471	CD molecules
+HGNC:4047	FZD9	frizzled class receptor 9	Approved	gene with protein product		FZD3, CD349	7q11.23	8326	ENSG00000188763	OTTHUMG00000023051	471	CD molecules
+HGNC:4039	FZD10	frizzled class receptor 10	Approved	gene with protein product		CD350	12q24.33	11211	ENSG00000111432	OTTHUMG00000168380	471	CD molecules
+HGNC:24692	FCAMR	Fc fragment of IgA and IgM receptor	Approved	gene with protein product		FKSG87, FCA/MR, CD351	1q32.1	83953	ENSG00000162897	OTTHUMG00000036579	471	CD molecules
+HGNC:21392	SLAMF6	SLAM family member 6	Approved	gene with protein product		KALI, NTBA, KALIb, Ly108, SF2000, NTB-A, CD352	1q23.2-q23.3	114836	ENSG00000162739	OTTHUMG00000022729	471	CD molecules
+HGNC:21391	SLAMF8	SLAM family member 8	Approved	gene with protein product		BLAME, SBBI42, CD353	1q23.2	56833	ENSG00000158714	OTTHUMG00000035433	471	CD molecules
+HGNC:17760	TREM1	triggering receptor expressed on myeloid cells 1	Approved	gene with protein product		TREM-1, CD354	6p21.1	54210	ENSG00000124731	OTTHUMG00000014674	471	CD molecules
+HGNC:24313	CRTAM	cytotoxic and regulatory T cell molecule	Approved	gene with protein product		CD355	11q24.1	56253	ENSG00000109943	OTTHUMG00000166026	471	CD molecules
+HGNC:11914	TNFRSF18	TNF receptor superfamily member 18	Approved	gene with protein product		AITR, GITR, CD357	1p36.33	8784	ENSG00000186891	OTTHUMG00000001414	471	CD molecules
+HGNC:13469	TNFRSF21	TNF receptor superfamily member 21	Approved	gene with protein product		DR6, CD358	6p12.3	27242	ENSG00000146072	OTTHUMG00000014796	471	CD molecules
+HGNC:6006	IL21R	interleukin 21 receptor	Approved	gene with protein product		CD360	16p12.1	50615	ENSG00000103522	OTTHUMG00000131675	471	CD molecules
+HGNC:3500	EVI2B	ecotropic viral integration site 2B	Approved	gene with protein product		D17S376, EVDB, CD361	17q11.2	2124	ENSG00000185862	OTTHUMG00000132869	471	CD molecules
+HGNC:10659	SDC2	syndecan 2	Approved	gene with protein product	HSPG, HSPG1	fibroglycan, SYND2, CD362	8q22.1	6383	ENSG00000169439	OTTHUMG00000164689	471	CD molecules
+HGNC:3165	S1PR1	sphingosine-1-phosphate receptor 1	Approved	gene with protein product	EDG1	edg-1, D1S3362, CD363	1p21.2	1901	ENSG00000170989	OTTHUMG00000010835	471	CD molecules
+HGNC:21245	PI16	peptidase inhibitor 16	Approved	gene with protein product		MGC45378, dJ90K10.5, MSMBBP, CD364	6p21.2	221476	ENSG00000164530	OTTHUMG00000014611	471	CD molecules
+HGNC:17866	HAVCR1	hepatitis A virus cellular receptor 1	Approved	gene with protein product		HAVCR-1, TIM-1, TIM1, HAVCR, TIMD1, CD365, KIM1	5q33.3	26762	ENSG00000113249	OTTHUMG00000163466	471	CD molecules
+HGNC:13257	CLEC4A	C-type lectin domain family 4 member A	Approved	gene with protein product	CLECSF6	DCIR, DDB27, CD367	12p13.31	50856	ENSG00000111729	OTTHUMG00000168571	471	CD molecules
+HGNC:14554	CLEC4D	C-type lectin domain family 4 member D	Approved	gene with protein product	CLECSF8	Mpcl, CD368, MCL, Dectin-3	12p13.31	338339	ENSG00000166527	OTTHUMG00000168674	471	CD molecules
+HGNC:14558	CLEC7A	C-type lectin domain containing 7A	Approved	gene with protein product	CLECSF12	dectin-1, hDectin-1, CD369, SCARE2	12p13.2	64581	ENSG00000172243	OTTHUMG00000133597	471	CD molecules
+HGNC:26705	CLEC9A	C-type lectin domain containing 9A	Approved	gene with protein product		UNQ9341, HEEE9341, CD370, DNGR-1	12p13.2	283420	ENSG00000197992	OTTHUMG00000168398	471	CD molecules
+HGNC:31713	CLEC12A	C-type lectin domain family 12 member A	Approved	gene with protein product		CLL-1, MICL, CD371, DCAL-2	12p13.31	160364	ENSG00000172322	OTTHUMG00000168396	471	CD molecules
