@@ -418,7 +418,9 @@ class scRNA_functions:
 
 	# Merging clusters using a user defined dictionary
 	def mergeClusters(self, adata, newName=None, labels=None, cluster=None, verbose=False):
-
+		
+		toExit = False
+		
 		# Checking if the cluster is not None
 		if cluster is None:
 			print(" * Error! None for 'cluster' is an invalide column of .obs, please provide one of the column in .obs")
