@@ -64,7 +64,7 @@ To be able to run all the analyses the following packages are required:
 ## <a name="data"></a>Data ##
 
 The folder <a href="https://gitlab.com/cvejic-group/integrative-scrna-scatac-human-foetal/-/tree/master/Data">Data</a> includes the following subfolders:
-- <a href="https://gitlab.com/cvejic-group/integrative-scrna-scatac-human-foetal/-/tree/master/Data/Samples">Samples</a> contains the gene expression matrices of our 15 scRNA-Seq samples as well as the fragment matrices of our 3 scATAC-Seq samples;
+- <a href="https://gitlab.com/cvejic-group/integrative-scrna-scatac-human-foetal/-/tree/master/Data/Samples">Samples</a> contains the gene expression matrices of our 15 scRNA-Seq samples. The scATA-Seq data are stored in this <a href="https://u.pcloud.link/publink/show?code=XZdMm1XZssJXAvpOTVyH183w4QwCN4PtroPk">Seurat object</a>. This object contains the filtered cells after QC (3611 cells) from the 3 batches. There are 2 assays (peaks and bins) with raw data in the data slot and the binarized one in the counts slot;
 - <a href="https://gitlab.com/cvejic-group/integrative-scrna-scatac-human-foetal/-/tree/master/Data/ScanpyObjets">ScanpyObjets</a> contains the `SCANPY`'s objects generated and used in the [Jupyter Notebooks](#notebooks);
 - <a href="https://gitlab.com/cvejic-group/integrative-scrna-scatac-human-foetal/-/tree/master/Data/scATAC_CSV_file_for_Scanpy">scATAC_CSV_file_for_Scanpy</a> contains the `.CSV` files necessary to build the `SCANPY`'s object used to infer the differentiation trajectories of our 3 scATAC-Seq samples.
 
