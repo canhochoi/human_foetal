@@ -29,8 +29,13 @@ import seaborn as sns
 import matplotlib as mpl
 mpl.use('Agg')
 
-from tensorflow.contrib.layers import xavier_initializer
-slim = tf.contrib.slim
+# from tensorflow.contrib.layers import xavier_initializer
+# for new tensorflow version
+xavier_initializer = tf.keras.initializers.GlorotUniform
+
+# slim = tf.contrib.slim
+import tf_slim as slim
+
 
 # Core class of scAEspy
 class scAEspy(object):
@@ -117,7 +122,8 @@ class scAEspy(object):
 
             random.seed(self.__seed)
             np.random.seed(self.__seed)
-            tf.set_random_seed(self.__seed)
+            # tf.set_random_seed(self.__seed)
+            tf.random.set_seed(42)
             os.environ['PYTHONHASHSEED'] = str(self.__seed)
 
     # Definition of the MSE loss function
@@ -383,7 +389,7 @@ class scAEspy(object):
     # Build the whole AE (i.e., encoder, decoder, loss function and divergence functions)
     def __build(self):
 
-        tf.reset_default_graph()
+        # tf.reset_default_graph()
 
         # Reset the seed for reproducibility, if required. 
         if self.__seed is not None:

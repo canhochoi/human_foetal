@@ -1,0 +1,119 @@
+---
+title: "Merged ATAC-seq analysis + Harmony"
+output: html_notebook
+---
+
+```{r Load libraries}
+library(Matrix)
+library(tidyverse)
+library(chromVAR)
+set.seed(1978)
+library(data.table)
+library(Seurat)
+library(Signac)
+library(harmony)
+library(BSgenome.Hsapiens.UCSC.hg38)
+library(EnsDb.Hsapiens.v86)
+```
+
+```{r}
+merged.filt = readRDS( file = "/datadisk/Desktop/Projects/SCRNATAC/scATAC/files/merged234.Snap.filt.Rds")
+```
+
+# Continue with merged data 
+```{r}
+set.seed(2017)
+merged.filt <- merged.filt %>% 
+               RunTFIDF( method = 2) %>%
+               FindTopFeatures( min.cutoff = 'q0') %>%
+               RunSVD(
+                assay = 'peaks',
+                reduction.key = 'LSI_',
+                reduction.name = 'lsi') 
+
+FeatureScatter(merged.filt, 'LSI_1', 'nCount_peaks')
+FeatureScatter(merged.filt, 'LSI_2', 'nCount_peaks')
+pca.dim = 2:50
+merged.filt = merged.filt %>%
+               RunUMAP( reduction = 'lsi', dims = pca.dim, umap.method = "uwot",
+                        a = 1, b = 0.9, n.neighbors = 10) %>%
+               FindNeighbors( reduction = 'lsi', dims = pca.dim,annoy.metric = "cosine") %>%
+               FindClusters( resolution = 1,verbose = FALSE)
+
+```
+
+```{r}
+ggplot() +
+  geom_point(aes(y = merged.filt@reductions$lsi@stdev / sum(merged.filt@reductions$lsi@stdev), x = 1:50)) + 
+  xlab("LSI dimensions") + ylab("Variance explaned")
+
+ggplot() + geom_point(aes(x = pca.dim, y = abs(sapply(pca.dim, function(i) cor(merged.filt@meta.data$nCount_peaks, merged.filt@reductions$lsi@cell.embeddings[,i]))))) +
+  xlab("LSI dimensions") + ylab("Correlation fragments in peaks with lsi dimension")
+
+ggplot() + geom_point(aes(x = pca.dim, y= abs(sapply(pca.dim, function(i) cor(merged.filt@meta.data$duplication_rate, merged.filt@reductions$lsi@cell.embeddings[,i]))))) +
+  xlab("LSI dimensions") + ylab("Correlation duplication rate with lsi dimension")
+
+
+
+
+DimPlot(object = merged.filt, label = TRUE) + NoLegend()
+
+
+DimPlot(object = merged.filt, label = F, group.by = "origin")
+
+DimPlot(object = merged.filt, label = F, group.by = "SAMPLE")
+
+DimPlot(object = merged.filt, label = F, group.by = "batch")
+```
+
+
+
+## Harmony 
+
+```{r}
+
+library(harmony)
+set.seed(2017)
+pca.dim.cor = 2:50
+
+
+test <- harmony::RunHarmony(
+  object = merged.filt,
+  group.by.vars = c("SAMPLE","batch","origin"),
+  reduction = 'lsi',
+  assay.use = 'peaks',
+  project.dim = FALSE,
+  dims.use = pca.dim.cor,
+  max.iter.harmony = 20,
+   plot_convergence = T,
+  # tau = 5,
+  max.iter.cluster = 200,
+  sigma = 0.25,
+  theta = c(2,4,4)
+)
+
+
+
+
+# re-compute the UMAP using corrected LSI embeddings
+test <- test %>% RunUMAP(dims = 1:50, reduction = 'harmony',
+                          umap.method = "uwot", n.neighbors = 10, n.components = 2
+                        # a = 1, b = 0.9
+                        ) %>%
+                 FindNeighbors( reduction = 'harmony', dims = 1:50,annoy.metric = "cosine") %>%
+                 FindClusters( resolution = 0.45, verbose = FALSE)
+
+
+```
+```{r}
+DimPlot(test, pt.size = 0.1) + ggplot2::ggtitle("Harmony integration")
+
+DimPlot(test, pt.size = 0.1, group.by = "SAMPLE") 
+DimPlot(test, pt.size = 0.1, group.by = "origin") 
+DimPlot(test, pt.size = 0.1, group.by = "batch") 
+```
+
+```{r}
+saveRDS(test,  file = "/datadisk/Desktop/Projects/SCRNATAC/scATAC/files/test.merged234.Snap.HA.Rds")
+```
+
